@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Rejoins ma Ligue Privée sur Ask TikiStata ⚽</title>
+    <meta name="description" id="meta-desc" content="Tu es invité à rejoindre une Ligue Privée sur le Défi Foot Quotidien Ask TikiStata ! Compare ton score (/1000) et ta série avec tes amis.">
+    <link rel="canonical" href="https://eljietech.fr/asktikistata/join/" />
+    <link rel="icon" type="image/png" href="../app/tikistata-icon.png">
+
+    <!-- Open Graph Social Card -->
+    <meta property="og:title" content="🏆 Rejoins ma Ligue Privée Ask TikiStata !">
+    <meta property="og:description" content="Relève le Défi Foot Quotidien en 60s et viens battre mon score (/1000) et ma série dans notre ligue entre amis !">
+    <meta property="og:image" content="https://eljietech.fr/asktikistata/app/tikistata-join-og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:site_name" content="Ask TikiStata · Eljie Tech">
+    <meta property="og:url" content="https://eljietech.fr/asktikistata/join/">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="🏆 Rejoins ma Ligue Privée Ask TikiStata !">
+    <meta name="twitter:description" content="Relève le Défi Foot Quotidien en 60s et viens battre mon score et ma série dans notre ligue entre amis !">
+    <meta name="twitter:image" content="https://eljietech.fr/asktikistata/app/tikistata-join-og.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --blue: #1D63FF;
+            --sky: #0EA5E9;
+            --cyan: #00F0FF;
+            --gold: #FFD166;
+            --bg: #050712;
+            --card-bg: rgba(14, 21, 42, 0.84);
+            --grad: linear-gradient(135deg, var(--blue) 0%, var(--sky) 55%, var(--cyan) 100%);
+            --text: #F4F7FF;
+            --muted: #98A6C7;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 24px 16px;
+            position: relative;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            inset: -20%;
+            background:
+                radial-gradient(42% 42% at 20% 18%, rgba(29, 99, 255, 0.36), transparent 70%),
+                radial-gradient(40% 40% at 82% 82%, rgba(255, 209, 102, 0.22), transparent 70%);
+            z-index: 0;
+            pointer-events: none;
+        }
+        .main-card {
+            position: relative;
+            z-index: 1;
+            background: var(--card-bg);
+            border: 1px solid rgba(0, 240, 255, 0.42);
+            border-radius: 30px;
+            padding: 36px 28px;
+            max-width: 480px;
+            width: 100%;
+            text-align: center;
+            backdrop-filter: blur(20px);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.68);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 16px;
+        }
+        .app-icon {
+            width: 88px;
+            height: 88px;
+            border-radius: 22px;
+            box-shadow: 0 12px 30px rgba(29, 99, 255, 0.45);
+        }
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(255, 209, 102, 0.14);
+            border: 1px solid rgba(255, 209, 102, 0.45);
+            color: var(--gold);
+            font-size: 0.76rem;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+        }
+        h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.15rem;
+            line-height: 1.1;
+            background: var(--grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .lead { color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+        .code-box {
+            width: 100%;
+            background: rgba(5, 10, 24, 0.85);
+            border: 1.5px dashed rgba(0, 240, 255, 0.55);
+            border-radius: 16px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+        .code-label { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+        .code-value { font-family: 'Oswald', monospace; font-size: 2.2rem; letter-spacing: 6px; color: var(--cyan); font-weight: 700; }
+        .btn-primary {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 20px;
+            border-radius: 16px;
+            text-decoration: none;
+            background: var(--grad);
+            color: #040914;
+            font-weight: 800;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 26px rgba(0, 240, 255, 0.32);
+        }
+        .btn-copy {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            color: #fff;
+            padding: 8px 16px;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .divider {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--muted);
+            font-size: 0.78rem;
+            margin-top: 4px;
+        }
+        .divider::before, .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: rgba(255, 255, 255, 0.12);
+        }
+        .store-row {
+            display: flex;
+            gap: 10px;
+            width: 100%;
+        }
+        .btn-store {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 14px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: #fff;
+            background: #0B1224;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            font-size: 0.88rem;
+            font-weight: 700;
+        }
+        .btn-store.highlight {
+            border-color: rgba(0, 240, 255, 0.55);
+            background: rgba(29, 99, 255, 0.22);
+        }
+        footer { margin-top: 20px; color: var(--muted); font-size: 0.78rem; z-index: 1; }
+        footer a { color: var(--cyan); text-decoration: none; }
+    </style>
+</head>
+<body>
+    <main class="main-card">
+        <img class="app-icon" src="../app/tikistata-icon.png" alt="Ask TikiStata">
+        <div class="badge"><i class="fas fa-trophy"></i> <span id="badge-txt">Invitation Ligue Privée</span></div>
+        <h1 id="heading-txt">Rejoins ma Ligue TikiStata !</h1>
+        <p class="lead" id="lead-txt">Affronte tes amis chaque jour sur le Défi Foot 60s : classement hebdo, mensuel et séries de victoires.</p>
+
+        <div class="code-box" id="code-box" style="display:none;">
+            <span class="code-label" id="code-label">Code de la ligue</span>
+            <div class="code-value" id="code-value">------</div>
+            <button class="btn-copy" id="btn-copy" onclick="copyCode()"><i class="fas fa-copy"></i> <span id="copy-txt">Copier le code</span></button>
+        </div>
+
+        <a class="btn-primary" id="open-app-btn" href="asktikistata://asktikistata.com/daily-question">
+            <i class="fas fa-bolt"></i> <span id="open-txt">Rejoindre dans Ask TikiStata</span>
+        </a>
+
+        <div class="divider"><span id="no-app-txt">Pas encore l'application ?</span></div>
+
+        <div class="store-row">
+            <a class="btn-store" id="btn-ios" href="https://apps.apple.com/app/id6759181568" target="_blank" rel="noopener">
+                <i class="fab fa-apple"></i> App Store
+            </a>
+            <a class="btn-store" id="btn-android" href="https://play.google.com/store/apps/details?id=com.asktikistata.app" target="_blank" rel="noopener">
+                <i class="fab fa-google-play"></i> Google Play
+            </a>
+        </div>
+    </main>
+
+    <footer>&copy; 2026 <a href="../../">Eljie Tech</a> — Ask TikiStata</footer>
+
+    <script>
+        (function() {
+            var p = new URLSearchParams(window.location.search);
+            var rawCode = (p.get('code') || '').replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 8);
+            var navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || 'fr').toLowerCase();
+            var isEn = navLang.startsWith('en');
+
+            if (isEn) {
+                document.documentElement.lang = 'en';
+                document.getElementById('badge-txt').textContent = 'Private League Invite';
+                document.getElementById('heading-txt').textContent = 'Join my TikiStata League!';
+                document.getElementById('lead-txt').textContent = 'Challenge your friends every day on the 60s Football Quiz: weekly & monthly points + streak leaderboards.';
+                document.getElementById('code-label').textContent = 'League Code';
+                document.getElementById('copy-txt').textContent = 'Copy code';
+                document.getElementById('open-txt').textContent = 'Open in Ask TikiStata';
+                document.getElementById('no-app-txt').textContent = 'Don\'t have the app yet?';
+            }
+
+            var deepLink = rawCode
+                ? 'asktikistata://asktikistata.com/daily-question?joinLeague=' + encodeURIComponent(rawCode)
+                : 'asktikistata://asktikistata.com/daily-question';
+
+            document.getElementById('open-app-btn').href = deepLink;
+            if (rawCode) {
+                document.getElementById('code-box').style.display = 'flex';
+                document.getElementById('code-value').textContent = rawCode;
+            }
+
+            window.copyCode = function() {
+                if (!rawCode) return;
+                navigator.clipboard && navigator.clipboard.writeText(rawCode);
+                document.getElementById('copy-txt').textContent = isEn ? 'Copied!' : 'Copié !';
+                setTimeout(function() {
+                    document.getElementById('copy-txt').textContent = isEn ? 'Copy code' : 'Copier le code';
+                }, 2000);
+            };
+
+            var ua = navigator.userAgent || '';
+            var isIOS = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) ||
+                        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+            var isAndroid = /android/i.test(ua);
+            if (isIOS) document.getElementById('btn-ios').classList.add('highlight');
+            if (isAndroid) document.getElementById('btn-android').classList.add('highlight');
+
+            // Auto-attempt deep link on mobile (safe non-blocking fallback to page + store buttons)
+            if ((isIOS || isAndroid) && p.get('noredirect') !== '1') {
+                setTimeout(function() {
+                    window.location.href = deepLink;
+                }, 150);
+            }
+        })();
+    </script>
+</body>
+</html>
