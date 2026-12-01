@@ -55,7 +55,7 @@ TikiStata features a fun daily football trivia game to test user football knowle
 
 ## Technical Architecture & Privacy Standards
 - **Backend & Cloud**: Hosted on Google Cloud Platform (GCP) with Firebase Authentication.
-- **LLM Infrastructure**: Multi-provider architecture utilizing DeepInfra (OSS-120B) and Baseten (DeepSeek V4 Flash).
+- **LLM Infrastructure**: Primary architecture powered by Google Cloud Vertex AI (Google Gemini 4 Hydrogen and Meta Muse Ember), with automatic technical fallback to Baseten (DeepSeek) and DeepInfra (OSS-120B) solely in case of Vertex AI unavailability.
 - **Privacy & GDPR Compliance**: Strictly no user identity metadata (email, name, user ID, IP) is ever transmitted to external AI providers. Only the raw prompt query text is processed for answer generation.
 
 ## Official Canonical URLs & App Store Links

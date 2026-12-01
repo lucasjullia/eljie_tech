@@ -1,6 +1,6 @@
 # TERMS AND CONDITIONS OF USE (TCU)
 
-**Last updated: November 16, 2026**
+**Last updated: December 1, 2026**
 
 
 
@@ -78,7 +78,7 @@ The Application provides an AI-powered conversational assistant specialized in f
 
 * third-party databases (including API-Football),
 
-* AI models operated through external service providers (including DeepInfra with the OSS-120B model and Baseten with the DeepSeek V4 Flash model).
+* AI models operated primarily via **Google Cloud Vertex AI** (including Google Gemini 4 Hydrogen and Meta Muse Ember), with exceptional technical fallback providers (Baseten with the DeepSeek model and DeepInfra with the OSS-120B model) used solely in the event of Vertex AI unavailability.
 
 The Application also offers interactive football and gamification features: pre-match tactical key points, the **Daily Question** quiz (with streaks and **Streak Freeze** shields), the **TikiDribble** arcade mini-game (featuring a weekly leaderboard displaying user nicknames), **theme badges & exploration missions** rewarding temporary bonus question packs, and result sharing cards.
 

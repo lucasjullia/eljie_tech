@@ -1,6 +1,6 @@
 # POLITIQUE DE CONFIDENTIALITÉ
 
-**Dernière mise à jour : 16 novembre 2026**
+**Dernière mise à jour : 1er décembre 2026**
 
 
 
@@ -155,7 +155,7 @@ L’Application repose sur les prestataires suivants :
 
 * **Publicité :** Google AdMob
 
-* **Intelligence artificielle :** DeepInfra (modèle OSS-120B) et Baseten (modèle DeepSeek V4 Flash)
+* **Intelligence artificielle :** Google Cloud Vertex AI (modèles Google Gemini 4 Hydrogen et Meta Muse Ember) à titre principal ; uniquement en cas d'indisponibilité technique exceptionnelle de Vertex AI (bascule de secours / fallback), Baseten (modèle DeepSeek) et DeepInfra (modèle OSS-120B).
 
 * **Données sportives :** api-football.com (aucune donnée personnelle transmise)
 
@@ -173,7 +173,7 @@ Chaque prestataire agit en tant que sous-traitant au sens du RGPD et applique se
 
 Certains prestataires tiers et sous-traitants peuvent traiter des données en dehors de l’Union européenne / Espace Économique Européen (EEE) :
 
-* **États-Unis :** prestataires d'hébergement, d'authentification, de paiement, de publicité et d'IA (Google Cloud Platform, DeepInfra, Baseten, RevenueCat, GitHub).
+* **États-Unis :** prestataires d'hébergement, d'authentification, de paiement, de publicité et d'IA (Google Cloud Platform / Vertex AI, RevenueCat, GitHub ; ainsi que Baseten et DeepInfra uniquement en cas de bascule de secours technique exceptionnelle).
 
 L’Éditeur s’assure que l’ensemble de ces transferts respecte les exigences du RGPD :
 

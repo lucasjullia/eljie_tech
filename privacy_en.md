@@ -1,6 +1,6 @@
 # PRIVACY POLICY
 
-**Last updated: November 16, 2026**
+**Last updated: December 1, 2026**
 
 
 
@@ -159,7 +159,7 @@ The Application relies on the following service providers:
 
 * **Advertising:** Google AdMob  
 
-* **Artificial intelligence:** DeepInfra (OSS-120B model) and Baseten (DeepSeek V4 Flash model)  
+* **Artificial intelligence:** Google Cloud Vertex AI (Google Gemini 4 Hydrogen and Meta Muse Ember models) as primary infrastructure; solely as an exceptional technical fallback in the event of Vertex AI unavailability, Baseten (DeepSeek model) and DeepInfra (OSS-120B model).
 
 * **Sports data:** api-football.com (no personal data transmitted)
 
@@ -177,7 +177,7 @@ Each provider acts as a data processor within the meaning of the GDPR and applie
 
 Certain third-party service providers and data processors may process data outside the European Union / European Economic Area (EEA):
 
-* **United States:** hosting, authentication, payment, advertising, and AI service providers (Google Cloud Platform, DeepInfra, Baseten, RevenueCat, GitHub).
+* **United States:** hosting, authentication, payment, advertising, and AI service providers (Google Cloud Platform / Vertex AI, RevenueCat, GitHub; as well as Baseten and DeepInfra solely in the event of an exceptional technical fallback).
 
 The Publisher ensures that all such transfers comply with GDPR requirements:
 

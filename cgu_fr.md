@@ -1,6 +1,6 @@
 # CONDITIONS GÉNÉRALES D’UTILISATION (CGU)
 
-**Dernière mise à jour : 16 novembre 2026**
+**Dernière mise à jour : 1er décembre 2026**
 
 
 
@@ -78,7 +78,7 @@ L’Application propose un assistant conversationnel basé sur l’intelligence 
 
 * de bases de données tierces (notamment API-Football),
 
-* de modèles d’IA exploités via des prestataires externes (notamment DeepInfra avec le modèle OSS-120B et Baseten avec le modèle DeepSeek V4 Flash).
+* de modèles d’IA exploités via **Google Cloud Vertex AI** (notamment Google Gemini 4 Hydrogen et Meta Muse Ember) à titre principal, ainsi que des prestataires de secours technique exceptionnels (Baseten avec le modèle DeepSeek et DeepInfra avec le modèle OSS-120B) uniquement en cas d'indisponibilité de Vertex AI.
 
 L'Application inclut également des fonctionnalités communautaires et ludiques : l'analyse tactique d'avant-match (points clés), la **Question Quotidienne** (quiz de culture foot avec système de séries et **Boucliers de série / Streak Freeze**), le mini-jeu **TikiDribble** (avec classement hebdomadaire public basé sur le pseudo), un système de **badges et missions d'exploration** offrant des packs de questions bonus temporaires, ainsi que des cartes de partage.
 

@@ -1,6 +1,6 @@
 # MENTIONS LÉGALES
 
-**En vigueur au 16 novembre 2026**
+**En vigueur au 1er décembre 2026**
 
 
 
@@ -102,11 +102,9 @@ Le backend de l'application Splitou (Firebase : base de données, fonctions, hé
 
 **Intelligence artificielle :**
 
-* **DeepInfra** (modèles open-source, dont OSS-120B)
+* **Google Cloud Vertex AI** : modèles **Google Gemini 4 Hydrogen** et **Meta Muse Ember** pour l'application Ask TikiStata ; **Google Gemini** pour la lecture des tickets de caisse dans l'application Splitou (les photos ne sont pas conservées)
 
-* **Baseten** (modèle DeepSeek V4 Flash) 
-
-* **Google Gemini via Vertex AI** (lecture des tickets de caisse dans l'application Splitou ; les photos ne sont pas conservées)
+* **Secours technique exceptionnel (fallback Ask TikiStata uniquement en cas d'indisponibilité de Vertex AI) :** Baseten (modèle DeepSeek) et DeepInfra (modèle OSS-120B)
 
 
 
