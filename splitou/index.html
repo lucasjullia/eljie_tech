@@ -31,7 +31,7 @@
     <meta name="description" id="meta-desc"
         content="Splitou : photographiez l'addition, l'IA lit chaque article, vos amis scannent un QR code et cochent ce qu'ils ont pris en direct, sans installer d'application. Remboursement par Wero, Lydia, Revolut, PayPal ou espèces. Mode Voyages & Groupes avec édition en direct, multi-devises, statistiques, trophées et export PDF/CSV. Disponible en 7 langues.">
     <meta name="keywords"
-        content="Splitou, partage addition, partager la note, ticket de caisse, rembourser amis, IA, scan ticket, QR code, dépenses de groupe, voyage, colocation, Pass Vacances, Splitou Premium, export PDF CSV, multi-devises, trophées, Wero, Lydia, Revolut, PayPal, Eljie Tech">
+        content="Splitou, partage addition, partager la note, ticket de caisse, rembourser amis, IA, scan ticket, QR code, dépenses de groupe, voyage, colocation, Pass Voyage VIP, groupe VIP, Pass Vacances, Splitou Premium, export PDF CSV, multi-devises, trophées, Wero, Lydia, Revolut, PayPal, Eljie Tech">
     <link rel="canonical" href="https://eljietech.fr/splitou/" />
     <link rel="alternate" hreflang="fr" href="https://eljietech.fr/splitou/" />
     <link rel="alternate" hreflang="en" href="https://eljietech.fr/splitou/?lang=en" />
@@ -88,7 +88,10 @@
                     ],
                     "offers": [
                         { "@type": "Offer", "name": "Gratuit (quota mensuel de scans IA + scans bonus via vidéo publicitaire)", "price": "0", "priceCurrency": "EUR" },
-                        { "@type": "Offer", "name": "Pass Vacances (30 jours d'accès Premium sans renouvellement automatique)", "price": "2.99", "priceCurrency": "EUR" },
+                        { "@type": "Offer", "name": "Pass Voyage VIP – Petit groupe (VIP à vie sur 1 groupe jusqu'à 4 pers., 120 scans IA partagés + 30 j sans pub dans l'app)", "price": "3.99", "priceCurrency": "EUR" },
+                        { "@type": "Offer", "name": "Pass Voyage VIP – Groupe d'amis (VIP à vie sur 1 groupe jusqu'à 10 pers., 250 scans IA partagés + 30 j sans pub dans l'app)", "price": "6.99", "priceCurrency": "EUR" },
+                        { "@type": "Offer", "name": "Pass Voyage VIP – Grande tribu (VIP à vie sur 1 groupe jusqu'à 25 pers., 500 scans IA partagés + 30 j sans pub dans l'app)", "price": "11.99", "priceCurrency": "EUR" },
+                        { "@type": "Offer", "name": "Pass Vacances (30 jours d'accès Premium personnel sans renouvellement automatique)", "price": "2.99", "priceCurrency": "EUR" },
                         { "@type": "Offer", "name": "Splitou Premium mensuel", "price": "1.99", "priceCurrency": "EUR" },
                         { "@type": "Offer", "name": "Splitou Premium annuel", "price": "14.99", "priceCurrency": "EUR" }
                     ]
@@ -108,8 +111,8 @@
                         },
                         {
                             "@type": "Question",
-                            "name": "Splitou est-il gratuit et que comprennent Splitou Premium et le Pass Vacances ?",
-                            "acceptedAnswer": { "@type": "Answer", "text": "Oui, la version gratuite inclut un quota mensuel de scans IA (rechargé chaque mois, avec la possibilité de débloquer des scans supplémentaires sans attendre en regardant une courte vidéo publicitaire), le partage par QR code et le mode Voyages & Groupes complet. Splitou Premium (1,99 €/mois ou 14,99 €/an, sans engagement) et le Pass Vacances (2,99 € en paiement unique pour 30 jours, sans renouvellement automatique) suppriment toutes les publicités et débloquent les scans IA illimités (usage raisonnable), la conversion automatique des devises étrangères au taux en direct ainsi que l'export des dépenses en PDF et CSV." }
+                            "name": "Splitou est-il gratuit et que comprennent le Pass Voyage VIP par groupe, le Pass Vacances et Splitou Premium ?",
+                            "acceptedAnswer": { "@type": "Answer", "text": "Oui, la version gratuite inclut un quota mensuel de scans IA (rechargé chaque mois, avec scans bonus via une courte vidéo publicitaire), le partage par QR code et le mode Voyages & Groupes complet. Pour un voyage à plusieurs, le Pass Voyage VIP par groupe (paiement unique sans renouvellement : 3,99 € jusqu'à 4 pers., 6,99 € jusqu'à 10 pers. ou 11,99 € jusqu'à 25 pers., partageable automatiquement en dépense dans le groupe) passe tout le groupe en VIP à vie (0 pub dans le groupe + 30 jours sans pub dans toute l'app, pool de 120 à 500 scans IA partagés, multi-devises automatique et export PDF/CSV). À titre individuel, Splitou Premium (1,99 €/mois ou 14,99 €/an, sans engagement) et le Pass Vacances (2,99 € pour 30 jours, sans renouvellement) offrent tous les avantages Premium partout dans l'application." }
                         },
                         {
                             "@type": "Question",
@@ -428,8 +431,9 @@
         #screens.empty { display: none; }
 
         /* PRICING */
-        .pricing { display: grid; grid-template-columns: repeat(3, minmax(0, 380px)); gap: 22px; justify-content: center; align-items: stretch; }
+        .pricing { display: grid; grid-template-columns: repeat(2, minmax(0, 520px)); gap: 22px; justify-content: center; align-items: stretch; }
         .plan { padding: 32px 26px; display: flex; flex-direction: column; }
+        .plan.vip { background: linear-gradient(155deg, rgba(245, 200, 76, .20), rgba(45, 34, 96, .68) 55%, rgba(212, 160, 23, .14)); border-color: rgba(245, 200, 76, .60); box-shadow: 0 18px 40px rgba(245, 200, 76, .10); }
         .plan.pass { background: linear-gradient(160deg, rgba(155, 77, 255, .20), rgba(91, 75, 255, .08)); border-color: rgba(155, 77, 255, .42); }
         .plan.premium { background: linear-gradient(160deg, rgba(91, 75, 255, .30), rgba(255, 92, 138, .14)); border-color: rgba(255, 92, 138, .55); }
         .plan-badge {
@@ -446,6 +450,8 @@
             border: 1px solid rgba(255, 255, 255, .18);
             color: var(--muted);
         }
+        .plan.vip .plan-badge { background: rgba(245, 200, 76, .22); border-color: rgba(245, 200, 76, .65); color: #fde68a; }
+        .plan.vip li i { color: #f5c84c; }
         .plan.pass .plan-badge { background: rgba(155, 77, 255, .22); border-color: rgba(155, 77, 255, .5); color: #dec9ff; }
         .plan.premium .plan-badge { background: rgba(255, 92, 138, .18); border-color: rgba(255, 92, 138, .55); color: #ff9ebb; }
         .plan h3 { font-size: 1.3rem; }
@@ -574,11 +580,11 @@
             <div class="features">
                 <div class="card"><div class="feat-icon"><i class="fas fa-users"></i></div><h3 data-i18n="f1t">Groupes & édition en direct</h3><p data-i18n="f1p">Invitez vos proches par lien ou QR code, ajoutez les dépenses par scan IA ou à la main et cochez vos articles à plusieurs en temps réel.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-sliders"></i></div><h3 data-i18n="f2t">Répartition ultra-flexible</h3><p data-i18n="f2p">Divisez chaque dépense à parts égales, par parts, par montants précis ou article par article.</p></div>
-                <div class="card"><div class="feat-icon"><i class="fas fa-earth-europe"></i></div><h3 data-i18n="f3t">Multi-devises</h3><p data-i18n="f3p">Saisissez vos dépenses en devises étrangères avec conversion automatique au taux en direct (Premium) ou taux libre.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-earth-europe"></i></div><h3 data-i18n="f3t">Multi-devises</h3><p data-i18n="f3p">Saisissez vos dépenses en devises étrangères avec conversion automatique au taux en direct (Premium / VIP) ou taux libre.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-scale-balanced"></i></div><h3 data-i18n="f4t">Soldes optimisés</h3><p data-i18n="f4p">L'algorithme d'équilibre calcule le nombre minimal de virements pour que tout le monde soit quitte.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-chart-pie"></i></div><h3 data-i18n="f5t">Statistiques détaillées</h3><p data-i18n="f5p">Graphiques par catégorie, comparatif « avancé vs consommé », évolution par jour, journée record et indicateurs clés.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-trophy"></i></div><h3 data-i18n="f6t">Trophées & Badges à vie</h3><p data-i18n="f6p">16 trophées en voyage et en solo (Banquier du groupe, Fine bouche, Roi de l'apéro…) conservés à vie dans votre palmarès.</p></div>
-                <div class="card"><div class="feat-icon"><i class="fas fa-file-export"></i></div><h3 data-i18n="f7t">Export PDF & CSV</h3><p data-i18n="f7p">Exportez vos notes et le bilan complet de vos voyages en PDF imprimable ou en tableur CSV / Excel (Premium).</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-file-export"></i></div><h3 data-i18n="f7t">Export PDF & CSV</h3><p data-i18n="f7p">Exportez vos notes et le bilan complet de vos voyages en PDF imprimable ou en tableur CSV / Excel (Premium / VIP).</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-bell"></i></div><h3 data-i18n="f8t">Synchronisation & alertes</h3><p data-i18n="f8p">Chaque membre est notifié lorsqu'une dépense est ajoutée et retrouve ses groupes sur tous ses appareils.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-language"></i></div><h3 data-i18n="f9t">Disponible en 7 langues</h3><p data-i18n="f9p">Français, anglais, espagnol, allemand, italien, portugais et néerlandais : l'app et la page invités s'adaptent à chacun.</p></div>
             </div>
@@ -594,7 +600,7 @@
             </div>
         </section>
         <section id="pricing" class="reveal">
-            <h2 class="section-title" data-i18n="price-title">Gratuit, Pass Vacances ou Premium</h2>
+            <h2 class="section-title" data-i18n="price-title">Gratuit, Pass Groupe VIP, Pass Vacances ou Premium</h2>
             <p class="section-sub" data-i18n="price-sub">Aucune publicité pendant que vos amis vous remboursent, même en version gratuite.</p>
             <div class="pricing">
                 <div class="card plan">
@@ -610,11 +616,24 @@
                         <li><i class="fas fa-check"></i><span data-i18n="p1e">Quelques publicités discrètes (jamais pour vos invités)</span></li>
                     </ul>
                 </div>
+                <div class="card plan vip">
+                    <span class="plan-badge" data-i18n="p4badge">Nouveau • Pour tout le groupe</span>
+                    <h3 data-i18n="p4t">Pass Voyage VIP</h3>
+                    <div class="price">3,99 € <small data-i18n="p4-from">/ groupe (4 pers.)</small></div>
+                    <div class="plan-sub" data-i18n="p4sub">ou 6,99 € (10 pers.) · 11,99 € (25 pers.) • Paiement unique</div>
+                    <ul>
+                        <li><i class="fas fa-crown"></i><span data-i18n="p4a">VIP à vie sur ce voyage pour tout le groupe, sans abonnement</span></li>
+                        <li><i class="fas fa-check"></i><span data-i18n="p4b">0 pub dans le groupe + 30 jours sans pub dans toute l'app</span></li>
+                        <li><i class="fas fa-check"></i><span data-i18n="p4c">Pool partagé de 120, 250 ou 500 scans IA dans le groupe</span></li>
+                        <li><i class="fas fa-check"></i><span data-i18n="p4d">Multi-devises automatique + export PDF et CSV pour tous</span></li>
+                        <li><i class="fas fa-check"></i><span data-i18n="p4e">Ajoutable automatiquement en dépense partagée (~0,48 € à 1 €/pers.)</span></li>
+                    </ul>
+                </div>
                 <div class="card plan pass">
                     <span class="plan-badge" data-i18n="p3badge">Sans renouvellement</span>
                     <h3 data-i18n="p3t">Pass Vacances</h3>
                     <div class="price">2,99 € <small data-i18n="for-30d">/ 30 jours</small></div>
-                    <div class="plan-sub" data-i18n="p3sub">Paiement unique • 0 prélèvement récurrent</div>
+                    <div class="plan-sub" data-i18n="p3sub">Paiement unique personnel • 0 prélèvement récurrent</div>
                     <ul>
                         <li><i class="fas fa-check"></i><span data-i18n="p3a">30 jours d'accès complet à Splitou Premium</span></li>
                         <li><i class="fas fa-check"></i><span data-i18n="p3b">Aucune publicité & scans IA illimités (usage raisonnable)</span></li>
@@ -657,8 +676,8 @@
                 <details><summary data-i18n="q1">Mes amis doivent-ils installer Splitou ?</summary><p data-i18n="a1">Non. Ils scannent le QR code avec l'appareil photo de leur téléphone : une page web s'ouvre dans leur navigateur (disponible en 7 langues), sans application ni compte à créer.</p></details>
                 <details><summary data-i18n="q2">Et si l'IA se trompe sur un article ?</summary><p data-i18n="a2">Splitou compare la somme des articles au total payé et vous signale tout écart. Vous pouvez corriger, ajouter ou supprimer une ligne avant de partager.</p></details>
                 <details><summary data-i18n="q3">Splitou gère-t-il le paiement ?</summary><p data-i18n="a3">Non : Splitou affiche vos coordonnées (Wero, Lydia, Revolut, PayPal, virement…) et le montant exact, mais le remboursement se fait dans l'application de paiement de chacun ou en espèces. Splitou ne touche jamais à votre argent.</p></details>
-                <details><summary data-i18n="q4">Comment fonctionnent la version gratuite, le Pass Vacances et Splitou Premium ?</summary><p data-i18n="a4">La version gratuite inclut un quota mensuel de scans IA rechargé le 1er du mois (avec la possibilité de débloquer des scans supplémentaires gratuitement et sans attendre en regardant une courte vidéo publicitaire), ainsi que le partage par QR code et le mode Voyages & Groupes. Splitou Premium (1,99 €/mois ou 14,99 €/an) et le Pass Vacances (2,99 € en paiement unique pour 30 jours, sans renouvellement automatique) suppriment toutes les publicités et débloquent les scans IA illimités (usage raisonnable), la conversion automatique des devises étrangères et l'export des dépenses en PDF et CSV.</p></details>
-                <details><summary data-i18n="q5">Que signifie « usage raisonnable » ?</summary><p data-i18n="a5">Les scans Premium et Pass Vacances sont illimités pour un usage personnel normal ; une limite technique élevée existe uniquement pour éviter les abus automatisés.</p></details>
+                <details><summary data-i18n="q4">Comment fonctionnent la version gratuite, le Pass Voyage VIP, le Pass Vacances et Splitou Premium ?</summary><p data-i18n="a4">La version gratuite inclut un quota mensuel de scans IA rechargé le 1er du mois (plus des scans bonus via une courte vidéo publicitaire), le partage par QR code et le mode Voyages & Groupes. Le Pass Voyage VIP (paiement unique sans renouvellement : 3,99 € jusqu'à 4 pers., 6,99 € jusqu'à 10 pers. ou 11,99 € jusqu'à 25 pers.) passe tout un groupe en VIP à vie (0 pub dans le groupe + 30 jours sans pub dans l'app, pool de 120 à 500 scans IA partagés, multi-devises et export PDF/CSV) et peut être ajouté automatiquement en dépense partagée dans le groupe. Pour un usage personnel, Splitou Premium (1,99 €/mois ou 14,99 €/an) et le Pass Vacances (2,99 € pour 30 jours, sans renouvellement) débloquent tous les avantages Premium partout dans l'application.</p></details>
+                <details><summary data-i18n="q5">Que signifie « usage raisonnable » ?</summary><p data-i18n="a5">Les scans Premium et Pass Vacances sont illimités pour un usage personnel normal ; une limite technique élevée existe uniquement pour éviter les abus automatisés. Sur un groupe équipé d'un Pass Voyage VIP, tous les membres couverts partagent le pool de scans du pack (120, 250 ou 500 scans, cumulables en cas d'extension).</p></details>
                 <details><summary data-i18n="q6">Comment supprimer mon compte ?</summary><p data-i18n="a6">Depuis l'application : Réglages → « Supprimer mon compte ». Vous pouvez aussi nous écrire à contact@eljietech.fr.</p></details>
             </div>
         </section>
@@ -720,17 +739,19 @@
                 "feat-title": "Aussi pour les voyages, les vacances et la coloc'", "feat-sub": "Le mode Voyages & Groupes centralise toutes les dépenses partagées en temps réel, et calcule qui doit combien à qui.",
                 f1t: "Groupes & édition en direct", f1p: "Invitez vos proches par lien ou QR code, ajoutez les dépenses par scan IA ou à la main et cochez vos articles à plusieurs en temps réel.",
                 f2t: "Répartition ultra-flexible", f2p: "Divisez chaque dépense à parts égales, par parts, par montants précis ou article par article.",
-                f3t: "Multi-devises", f3p: "Saisissez vos dépenses en devises étrangères avec conversion automatique au taux en direct (Premium) ou taux libre.",
+                f3t: "Multi-devises", f3p: "Saisissez vos dépenses en devises étrangères avec conversion automatique au taux en direct (Premium / VIP) ou taux libre.",
                 f4t: "Soldes optimisés", f4p: "L'algorithme d'équilibre calcule le nombre minimal de virements pour que tout le monde soit quitte.",
                 f5t: "Statistiques détaillées", f5p: "Graphiques par catégorie, comparatif « avancé vs consommé », évolution par jour, journée record et indicateurs clés.",
                 f6t: "Trophées & Badges à vie", f6p: "16 trophées en voyage et en solo (Banquier du groupe, Fine bouche, Roi de l'apéro…) conservés à vie dans votre palmarès.",
-                f7t: "Export PDF & CSV", f7p: "Exportez vos notes et le bilan complet de vos voyages en PDF imprimable ou en tableur CSV / Excel (Premium).",
+                f7t: "Export PDF & CSV", f7p: "Exportez vos notes et le bilan complet de vos voyages en PDF imprimable ou en tableur CSV / Excel (Premium / VIP).",
                 f8t: "Synchronisation & alertes", f8p: "Chaque membre est notifié lorsqu'une dépense est ajoutée et retrouve ses groupes sur tous ses appareils.",
                 f9t: "Disponible en 7 langues", f9p: "Français, anglais, espagnol, allemand, italien, portugais et néerlandais : l'app et la page invités s'adaptent à chacun.",
-                "price-title": "Gratuit, Pass Vacances ou Premium", "price-sub": "Aucune publicité pendant que vos amis vous remboursent, même en version gratuite.",
+                "price-title": "Gratuit, Pass Groupe VIP, Pass Vacances ou Premium", "price-sub": "Aucune publicité pendant que vos amis vous remboursent, même en version gratuite.",
                 p1badge: "Pour tous", p1t: "Gratuit", p1sub: "L'essentiel pour vos sorties et vos groupes",
                 p1a: "Quota mensuel de scans IA gratuits", p1b: "Scans supplémentaires gratuits via une courte vidéo pub", p1c: "Partage par QR code illimité (0 installation)", p1d: "Mode Voyages & Groupes, stats et trophées inclus", p1e: "Quelques publicités discrètes (jamais pour vos invités)",
-                p3badge: "Sans renouvellement", p3t: "Pass Vacances", "for-30d": "/ 30 jours", p3sub: "Paiement unique • 0 prélèvement récurrent",
+                p4badge: "Nouveau • Pour tout le groupe", p4t: "Pass Voyage VIP", "p4-from": "/ groupe (4 pers.)", p4sub: "ou 6,99 € (10 pers.) · 11,99 € (25 pers.) • Paiement unique",
+                p4a: "VIP à vie sur ce voyage pour tout le groupe, sans abonnement", p4b: "0 pub dans le groupe + 30 jours sans pub dans toute l'app", p4c: "Pool partagé de 120, 250 ou 500 scans IA dans le groupe", p4d: "Multi-devises automatique + export PDF et CSV pour tous", p4e: "Ajoutable automatiquement en dépense partagée (~0,48 € à 1 €/pers.)",
+                p3badge: "Sans renouvellement", p3t: "Pass Vacances", "for-30d": "/ 30 jours", p3sub: "Paiement unique personnel • 0 prélèvement récurrent",
                 p3a: "30 jours d'accès complet à Splitou Premium", p3b: "Aucune publicité & scans IA illimités (usage raisonnable)", p3c: "Conversion automatique des devises étrangères", p3d: "Export des dépenses en PDF et CSV (Excel)", p3e: "S'arrête seul après 30 jours, sans abonnement",
                 p2badge: "Le plus complet", p2t: "Splitou Premium", "per-month": "/ mois", yearly: "ou 14,99 € / an (-37 %)",
                 p2a: "Aucune publicité dans toute l'application", p2b: "Scans IA illimités (usage raisonnable)", p2c: "Conversion automatique des devises en direct", p2d: "Export complet des dépenses en PDF et CSV", p2e: "Sans engagement, résiliable à tout moment",
@@ -742,8 +763,8 @@
                 q1: "Mes amis doivent-ils installer Splitou ?", a1: "Non. Ils scannent le QR code avec l'appareil photo de leur téléphone : une page web s'ouvre dans leur navigateur (disponible en 7 langues), sans application ni compte à créer.",
                 q2: "Et si l'IA se trompe sur un article ?", a2: "Splitou compare la somme des articles au total payé et vous signale tout écart. Vous pouvez corriger, ajouter ou supprimer une ligne avant de partager.",
                 q3: "Splitou gère-t-il le paiement ?", a3: "Non : Splitou affiche vos coordonnées (Wero, Lydia, Revolut, PayPal, virement…) et le montant exact, mais le remboursement se fait dans l'application de paiement de chacun ou en espèces. Splitou ne touche jamais à votre argent.",
-                q4: "Comment fonctionnent la version gratuite, le Pass Vacances et Splitou Premium ?", a4: "La version gratuite inclut un quota mensuel de scans IA rechargé le 1er du mois (avec la possibilité de débloquer des scans supplémentaires gratuitement et sans attendre en regardant une courte vidéo publicitaire), ainsi que le partage par QR code et le mode Voyages & Groupes. Splitou Premium (1,99 €/mois ou 14,99 €/an) et le Pass Vacances (2,99 € en paiement unique pour 30 jours, sans renouvellement automatique) suppriment toutes les publicités et débloquent les scans IA illimités (usage raisonnable), la conversion automatique des devises étrangères et l'export des dépenses en PDF et CSV.",
-                q5: "Que signifie « usage raisonnable » ?", a5: "Les scans Premium et Pass Vacances sont illimités pour un usage personnel normal ; une limite technique élevée existe uniquement pour éviter les abus automatisés.",
+                q4: "Comment fonctionnent la version gratuite, le Pass Voyage VIP, le Pass Vacances et Splitou Premium ?", a4: "La version gratuite inclut un quota mensuel de scans IA rechargé le 1er du mois (plus des scans bonus via une courte vidéo publicitaire), le partage par QR code et le mode Voyages & Groupes. Le Pass Voyage VIP (paiement unique sans renouvellement : 3,99 € jusqu'à 4 pers., 6,99 € jusqu'à 10 pers. ou 11,99 € jusqu'à 25 pers.) passe tout un groupe en VIP à vie (0 pub dans le groupe + 30 jours sans pub dans l'app, pool de 120 à 500 scans IA partagés, multi-devises et export PDF/CSV) et peut être ajouté automatiquement en dépense partagée dans le groupe. Pour un usage personnel, Splitou Premium (1,99 €/mois ou 14,99 €/an) et le Pass Vacances (2,99 € pour 30 jours, sans renouvellement) débloquent tous les avantages Premium partout dans l'application.",
+                q5: "Que signifie « usage raisonnable » ?", a5: "Les scans Premium et Pass Vacances sont illimités pour un usage personnel normal ; une limite technique élevée existe uniquement pour éviter les abus automatisés. Sur un groupe équipé d'un Pass Voyage VIP, tous les membres couverts partagent le pool de scans du pack (120, 250 ou 500 scans, cumulables en cas d'extension).",
                 q6: "Comment supprimer mon compte ?", a6: "Depuis l'application : Réglages → « Supprimer mon compte ». Vous pouvez aussi nous écrire à contact@eljietech.fr.",
                 "docs-title": "Documentation & assistance", d1: "Politique de confidentialité", d2: "Conditions d'utilisation (CGU)", dcgv: "Conditions de vente (CGV)", d3: "Assistance", d4: "Suppression du compte",
                 contact: "Contact :", rights: "Tous droits réservés.", mentions: "Mentions légales",
@@ -780,17 +801,19 @@
                 "feat-title": "Also for trips, holidays and shared flats", "feat-sub": "Trips & Groups mode keeps every shared expense in one place in real time and works out who owes whom.",
                 f1t: "Groups & live editing", f1p: "Invite friends by link or QR code, add expenses by AI scan or manually, and tick items together in real time.",
                 f2t: "Ultra-flexible splits", f2p: "Split each expense equally, by shares, by exact amounts or item by item.",
-                f3t: "Multi-currency", f3p: "Log expenses in foreign currencies with automatic live exchange rate conversion (Premium) or custom rates.",
+                f3t: "Multi-currency", f3p: "Log expenses in foreign currencies with automatic live exchange rate conversion (Premium / VIP) or custom rates.",
                 f4t: "Optimised balances", f4p: "Our smart settlement algorithm computes the fewest transfers possible so everyone is square.",
                 f5t: "Detailed statistics", f5p: "Category charts, \"paid vs consumed\" breakdown, daily spending trends, record day and key insights.",
                 f6t: "Lifetime Trophies & Badges", f6p: "16 trip and solo trophies (Group Banker, Foodie, Happy-hour King…) permanently saved in your profile.",
-                f7t: "PDF & CSV export", f7p: "Export your bills and full trip summaries as printable PDF reports or CSV / Excel spreadsheets (Premium).",
+                f7t: "PDF & CSV export", f7p: "Export your bills and full trip summaries as printable PDF reports or CSV / Excel spreadsheets (Premium / VIP).",
                 f8t: "Live sync & alerts", f8p: "Every member is notified when an expense is added and syncs their groups across all devices.",
                 f9t: "Available in 7 languages", f9p: "French, English, Spanish, German, Italian, Portuguese and Dutch: the app and guest page adapt to everyone.",
-                "price-title": "Free, Vacation Pass or Premium", "price-sub": "No ads while your friends pay you back, even on the free plan.",
+                "price-title": "Free, Group VIP Pass, Vacation Pass or Premium", "price-sub": "No ads while your friends pay you back, even on the free plan.",
                 p1badge: "For everyone", p1t: "Free", p1sub: "Everything you need for outings and groups",
                 p1a: "Monthly quota of free AI scans", p1b: "Free bonus scans by watching a short video ad", p1c: "Unlimited QR code sharing (zero install)", p1d: "Trips & Groups mode, stats and trophies included", p1e: "A few unobtrusive ads (never for your guests)",
-                p3badge: "No auto-renewal", p3t: "Vacation Pass", "for-30d": "/ 30 days", p3sub: "One-time payment • No recurring billing",
+                p4badge: "New • For the whole group", p4t: "Group VIP Pass", "p4-from": "/ group (up to 4)", p4sub: "or €6.99 (up to 10) · €11.99 (up to 25) • One-time payment",
+                p4a: "Lifetime VIP on this trip for the whole group, no subscription", p4b: "Zero ads in the group + 30 days ad-free across the whole app", p4c: "Shared pool of 120, 250 or 500 AI scans in the group", p4d: "Automatic live multi-currency + PDF & CSV export for everyone", p4e: "Auto-added as a shared group expense (~€0.48 to €1/person)",
+                p3badge: "No auto-renewal", p3t: "Vacation Pass", "for-30d": "/ 30 days", p3sub: "Personal one-time payment • No recurring billing",
                 p3a: "30 days of full Splitou Premium access", p3b: "No ads & unlimited AI scans (fair use)", p3c: "Automatic foreign currency conversion", p3d: "Export expenses in PDF and CSV (Excel)", p3e: "Ends automatically after 30 days, no subscription",
                 p2badge: "Best value", p2t: "Splitou Premium", "per-month": "/ month", yearly: "or €14.99 / year (save 37%)",
                 p2a: "No ads anywhere in the app", p2b: "Unlimited AI scans (fair use)", p2c: "Automatic live currency conversion", p2d: "Full expense export in PDF and CSV", p2e: "No commitment, cancel anytime",
@@ -802,8 +825,8 @@
                 q1: "Do my friends need to install Splitou?", a1: "No. They scan the QR code with their phone camera: a web page opens in their browser (available in 7 languages), no app or account required.",
                 q2: "What if the AI gets an item wrong?", a2: "Splitou compares the item sum with the total paid and flags any difference. You can edit, add or delete lines before sharing.",
                 q3: "Does Splitou handle payments?", a3: "No: Splitou shows your payment details (Wero, Lydia, Revolut, PayPal, bank transfer…) and the exact amount, but the transfer happens in each person's payment app or in cash. Splitou never touches your money.",
-                q4: "How do the free plan, Vacation Pass and Splitou Premium work?", a4: "The free plan includes a monthly quota of AI scans recharged on the 1st of each month (plus free bonus scans unlocked anytime without waiting by watching a short video ad), as well as QR code sharing and Trips & Groups mode. Splitou Premium (€1.99/month or €14.99/year) and the Vacation Pass (€2.99 one-time payment for 30 days, with no auto-renewal) remove all ads and unlock unlimited AI scans (fair use), automatic foreign currency conversion, and PDF & CSV expense exports.",
-                q5: "What does \"fair use\" mean?", a5: "Premium and Vacation Pass scans are unlimited for normal personal use; a high technical cap exists only to prevent automated abuse.",
+                q4: "How do the free plan, Group VIP Pass, Vacation Pass and Splitou Premium work?", a4: "The free plan includes a monthly quota of AI scans recharged on the 1st of each month (plus bonus scans via a short video ad), QR code sharing and Trips & Groups mode. The Group VIP Pass (one-time payment, no renewal: €3.99 up to 4 people, €6.99 up to 10, or €11.99 up to 25) upgrades an entire group to lifetime VIP (zero ads in the group + 30 days ad-free across the app, shared pool of 120–500 AI scans, live multi-currency and PDF/CSV export) and can be automatically added as a shared group expense. For personal use, Splitou Premium (€1.99/month or €14.99/year) and the Vacation Pass (€2.99 for 30 days, no renewal) unlock all Premium benefits across the entire app.",
+                q5: "What does \"fair use\" mean?", a5: "Premium and Vacation Pass scans are unlimited for normal personal use; a high technical cap exists only to prevent automated abuse. On a group with a Group VIP Pass, covered members share the tier's scan pool (120, 250 or 500 scans, stackable when expanded).",
                 q6: "How do I delete my account?", a6: "In the app: Settings → \"Delete my account\". You can also email contact@eljietech.fr.",
                 "docs-title": "Documentation & support", d1: "Privacy policy", d2: "Terms of use", dcgv: "Terms of sale", d3: "Support", d4: "Account deletion",
                 contact: "Contact:", rights: "All rights reserved.", mentions: "Legal notice",
