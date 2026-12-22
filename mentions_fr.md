@@ -102,7 +102,7 @@ Le backend de l'application Splitou (Firebase : base de données, fonctions, hé
 
 **Intelligence artificielle :**
 
-* **Google Cloud Vertex AI** : modèles **Google Gemini 4 Hydrogen** et **Meta Muse Ember** pour l'application Ask TikiStata ; **Google Gemini** pour l'application Splitou (lecture des tickets de caisse, profils intelligents de consommation, structuration de la dictée vocale à partir du texte transcrit uniquement sans envoi d'audio, et import de groupe par capture d'écran — les photos et captures ne sont jamais conservées)
+* **Google Cloud Vertex AI** : modèles **Google Gemini** et **Meta Muse Ember** pour l'application Ask TikiStata ; **Google Gemini** pour l'application Splitou (lecture des tickets de caisse, profils intelligents de consommation, structuration de la dictée vocale à partir du texte transcrit uniquement sans envoi d'audio, et import de groupe par capture d'écran — les photos et captures ne sont jamais conservées)
 
 * **Secours technique exceptionnel (fallback Ask TikiStata uniquement en cas d'indisponibilité de Vertex AI) :** Baseten (modèle DeepSeek) et DeepInfra (modèle OSS-120B)
 

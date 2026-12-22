@@ -1,6 +1,6 @@
 # POLITIQUE DE CONFIDENTIALITÉ
 
-**Dernière mise à jour : 1er décembre 2026**
+**Dernière mise à jour : 22 décembre 2026**
 
 
 
@@ -155,7 +155,7 @@ L’Application repose sur les prestataires suivants :
 
 * **Publicité :** Google AdMob
 
-* **Intelligence artificielle :** Google Cloud Vertex AI (modèles Google Gemini 4 Hydrogen et Meta Muse Ember) à titre principal ; uniquement en cas d'indisponibilité technique exceptionnelle de Vertex AI (bascule de secours / fallback), Baseten (modèle DeepSeek) et DeepInfra (modèle OSS-120B).
+* **Intelligence artificielle :** Google Cloud Vertex AI (modèles Google Gemini et Meta Muse Ember) à titre principal ; uniquement en cas d'indisponibilité technique exceptionnelle de Vertex AI (bascule de secours / fallback), Baseten (modèle DeepSeek) et DeepInfra (modèle OSS-120B).
 
 * **Données sportives :** api-football.com (aucune donnée personnelle transmise)
 

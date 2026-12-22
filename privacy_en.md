@@ -1,6 +1,6 @@
 # PRIVACY POLICY
 
-**Last updated: December 1, 2026**
+**Last updated: December 22, 2026**
 
 
 
@@ -159,7 +159,7 @@ The Application relies on the following service providers:
 
 * **Advertising:** Google AdMob  
 
-* **Artificial intelligence:** Google Cloud Vertex AI (Google Gemini 4 Hydrogen and Meta Muse Ember models) as primary infrastructure; solely as an exceptional technical fallback in the event of Vertex AI unavailability, Baseten (DeepSeek model) and DeepInfra (OSS-120B model).
+* **Artificial intelligence:** Google Cloud Vertex AI (Google Gemini and Meta Muse Ember models) as primary infrastructure; solely as an exceptional technical fallback in the event of Vertex AI unavailability, Baseten (DeepSeek model) and DeepInfra (OSS-120B model).
 
 * **Sports data:** api-football.com (no personal data transmitted)
 
