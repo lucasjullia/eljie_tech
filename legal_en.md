@@ -1,6 +1,6 @@
 # LEGAL NOTICE
 
-**Effective as of December 1, 2026**
+**Effective as of December 22, 2026**
 
 
 
@@ -103,7 +103,7 @@ The Splitou backend (Firebase: database, functions and hosting of the guest page
 
 **Artificial intelligence services:**
 
-* **Google Cloud Vertex AI:** **Google Gemini 4 Hydrogen** and **Meta Muse Ember** models for Ask TikiStata; **Google Gemini** for receipt reading in the Splitou app (photos are not stored)
+* **Google Cloud Vertex AI:** **Google Gemini 4 Hydrogen** and **Meta Muse Ember** models for Ask TikiStata; **Google Gemini** for Splitou (receipt reading, smart consumption profiles, structuring voice dictation from transcribed text only with no audio upload, and screenshot-based group import — photos and screenshots are never stored)
 
 * **Exceptional technical fallback (Ask TikiStata only, in the event of Vertex AI unavailability):** Baseten (DeepSeek model) and DeepInfra (OSS-120B model)
 
