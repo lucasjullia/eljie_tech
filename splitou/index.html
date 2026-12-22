@@ -2,36 +2,14 @@
 <html lang="fr">
 
 <head>
-    <!-- SMART OS REDIRECT (Alternative Zero-SaaS Linktree) -->
-    <script>
-        (function() {
-            try {
-                var p = new URLSearchParams(window.location.search);
-                if (p.get('noredirect') === '1' || p.get('preview') === '1') return;
-                var ua = navigator.userAgent || navigator.vendor || window.opera || '';
-                var isIOS = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) ||
-                            (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-                var isAndroid = /android/i.test(ua);
-                var navLang = (navigator.languages && navigator.languages[0]) || navigator.language || 'fr';
-                var l = navLang.toLowerCase().slice(0, 2);
-                var iosUrl = 'https://apps.apple.com/app/id6820986023';
-                var playUrl = 'https://play.google.com/store/apps/details?id=app.splitou' + (l ? '&hl=' + l : '');
-                if (isIOS) {
-                    window.location.replace(iosUrl);
-                } else if (isAndroid) {
-                    window.location.replace(playUrl);
-                }
-            } catch (e) {}
-        })();
-    </script>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="page-title">Splitou – Partage d'addition & frais de groupe par IA | Eljie Tech</title>
+    <meta name="apple-itunes-app" content="app-id=6820986023">
+    <title id="page-title">Splitou – Partage d'addition &amp; frais de groupe par IA | Eljie Tech</title>
     <meta name="description" id="meta-desc"
-        content="Splitou : photographiez l'addition, l'IA lit chaque article, vos amis scannent un QR code et cochent ce qu'ils ont pris en direct, sans installer d'application. Remboursement par Wero, Lydia, Revolut, PayPal ou espèces. Mode Voyages & Groupes avec édition en direct, multi-devises, statistiques, trophées et export PDF/CSV. Disponible en 7 langues.">
+        content="Splitou 1.1 : scan de ticket par IA, Profils Intelligents (sans alcool, végé, vegan, sans porc), dictée vocale IA multi-règles, import Tricount/Splitwise en 5 s et partage par QR code sans installer d'app. Remboursement Wero, Lydia, Revolut, PayPal ou virement SEPA. Multi-devises manuel gratuit, Wrapped 9:16 et 16 trophées. 7 langues.">
     <meta name="keywords"
-        content="Splitou, partage addition, partager la note, ticket de caisse, rembourser amis, IA, scan ticket, QR code, dépenses de groupe, voyage, colocation, Pass Voyage VIP, groupe VIP, Pass Vacances, Splitou Premium, export PDF CSV, multi-devises, trophées, Wero, Lydia, Revolut, PayPal, Eljie Tech">
+        content="Splitou, alternative Tricount, alternative à Tricount, alternative Splitwise, remplacer Tricount, partage addition, partager la note, ticket de caisse, rembourser amis, IA, scan ticket, profils IA, sans alcool, végétarien, vegan, sans porc, dictée vocale IA, import Tricount, import Splitwise, multi-devises, Table Wrapped, Trip Wrapped, QR code, dépenses de groupe, voyage, colocation, Pass Voyage VIP, groupe VIP, Pass Vacances, Splitou Premium, export PDF CSV, trophées, Wero, Lydia, Revolut, PayPal, virement SEPA, Eljie Tech">
     <link rel="canonical" href="https://eljietech.fr/splitou/" />
     <link rel="alternate" hreflang="fr" href="https://eljietech.fr/splitou/" />
     <link rel="alternate" hreflang="en" href="https://eljietech.fr/splitou/?lang=en" />
@@ -39,7 +17,7 @@
 
     <meta property="og:title" id="og-title" content="Splitou – Photographiez. Partagez. On est quittes.">
     <meta property="og:description" id="og-desc"
-        content="L'IA lit l'addition, vos amis cochent ce qu'ils ont pris en direct depuis leur navigateur et vous remboursent en un geste. Mode Voyages & Groupes inclus.">
+        content="Scan IA, profils sans alcool/végé/sans porc, dictée vocale multi-règles, import Tricount/Splitwise en 5 s et remboursement sans installer d'app.">
     <meta property="og:image" content="https://eljietech.fr/splitou/splitou-og-fr.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -50,7 +28,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" id="tw-title" content="Splitou – Photographiez. Partagez. On est quittes.">
     <meta name="twitter:description" id="tw-desc"
-        content="L'IA lit l'addition, vos amis cochent ce qu'ils ont pris en direct depuis leur navigateur et vous remboursent en un geste. Mode Voyages & Groupes inclus.">
+        content="Scan IA, profils sans alcool/végé/sans porc, dictée vocale multi-règles, import Tricount/Splitwise en 5 s et remboursement sans installer d'app.">
     <meta name="twitter:image" content="https://eljietech.fr/splitou/splitou-og-fr.png">
 
     <script type="application/ld+json">
@@ -64,30 +42,35 @@
                     "operatingSystem": "ANDROID, IOS",
                     "applicationCategory": "FinanceApplication",
                     "applicationSubCategory": "Bill splitting and group expense tracking with AI receipt scanning",
-                    "softwareVersion": "1.0",
-                    "description": "Splitou lit l'addition grâce à l'IA (enseigne, articles, quantités, prix et remises), vérifie le total, puis affiche un QR code : les amis cochent ce qu'ils ont pris en direct depuis une simple page web, sans installation ni création de compte, et remboursent par Wero, Lydia, Revolut, PayPal, virement ou espèces. Un mode Voyages & Groupes gère les dépenses partagées en temps réel (répartitions flexibles, édition collaborative en direct, multi-devises automatique, équilibrage des dettes, statistiques détaillées, 16 trophées à débloquer et export PDF/CSV). Disponible en 7 langues.",
+                    "softwareVersion": "1.1",
+                    "description": "Splitou lit l'addition grâce à l'IA (enseigne, articles, quantités, prix, remises et tags alimentaires), exclut automatiquement l'alcool, la viande ou le porc selon les Profils Intelligents de chacun, comprend la dictée vocale IA multi-règles et importe vos groupes Tricount, Splitwise ou Splid en 5 secondes (capture d'écran IA ou CSV). Vos amis cochent ce qu'ils ont pris en direct via QR code sans installer d'app et remboursent par Wero, Lydia, Revolut, PayPal, virement SEPA (IBAN purgé automatiquement à la clôture) ou espèces. Mode Voyages & Groupes avec multi-devises manuel gratuit (taux en direct en Premium / Pass VIP), cartes partageables 9:16 Table & Trip Wrapped, statistiques et 16 trophées à vie. Disponible en 7 langues.",
                     "url": "https://eljietech.fr/splitou/",
                     "image": "https://eljietech.fr/splitou/splitou-icon.png",
                     "inLanguage": ["fr", "en", "es", "de", "it", "pt", "nl"],
                     "creator": { "@type": "Organization", "name": "Eljie Tech", "url": "https://eljietech.fr" },
                     "featureList": [
                         "Numérisation intelligente de tickets de caisse par IA (Google Vertex AI Gemini)",
+                        "Profils Intelligents IA (sans alcool, végétarien, vegan, sans viande, sans porc) avec étiquetage et exclusion automatique sur les tickets scannés",
+                        "Dictée vocale IA multi-règles (modes Addition & Voyages)",
+                        "Import Express en 5 secondes depuis Tricount, Splitwise ou Splid (capture d'écran IA des soldes ou fichier CSV)",
                         "Partage d'addition en direct par QR code ou lien web sans installation ni compte pour les invités",
-                        "Remboursement facilité via Wero, Lydia, Revolut, PayPal, virement bancaire ou espèces",
-                        "Mode Voyages & Groupes avec édition collaborative en direct et détection de présence",
-                        "Répartition ultra-flexible : égale, par parts, par montants ou article par article",
-                        "Conversion automatique multi-devises avec taux de change en direct",
+                        "Remboursement facilité via Wero, Lydia, Revolut, PayPal, virement bancaire SEPA (IBAN/BIC/Titulaire avec purge RGPD automatique à la clôture) ou espèces",
+                        "Mode Voyages & Groupes avec édition collaborative en direct, multi-payeurs, rentrées d'argent et détection de présence",
+                        "Répartition ultra-flexible : égale, par parts, par montants ou article par article (fractions 0,5, pourcentages, montants exacts)",
+                        "Multi-devises manuel gratuit pour tous + conversion automatique avec taux de change en direct (Premium / Pass Voyage VIP)",
                         "Algorithme d'équilibre financier minimisant le nombre de virements",
-                        "Statistiques détaillées (graphiques par catégorie, payé vs consommé, évolution quotidienne) et 16 Trophées & Badges conservés à vie",
+                        "Cartes visuelles 9:16 partageables Table Wrapped & Trip Wrapped générées 100 % sur l'appareil",
+                        "Statistiques détaillées et 16 Trophées & Badges conservés à vie",
                         "Export complet des dépenses et des comptes en PDF imprimable et CSV (Excel)",
                         "Application et page web invités disponibles en 7 langues (FR, EN, ES, DE, IT, PT, NL)"
                     ],
                     "isSimilarTo": [
                         { "@type": "SoftwareApplication", "name": "Tricount", "applicationCategory": "FinanceApplication" },
-                        { "@type": "SoftwareApplication", "name": "Splitwise", "applicationCategory": "FinanceApplication" }
+                        { "@type": "SoftwareApplication", "name": "Splitwise", "applicationCategory": "FinanceApplication" },
+                        { "@type": "SoftwareApplication", "name": "Splid", "applicationCategory": "FinanceApplication" }
                     ],
                     "offers": [
-                        { "@type": "Offer", "name": "Gratuit (quota mensuel de scans IA + scans bonus via vidéo publicitaire)", "price": "0", "priceCurrency": "EUR" },
+                        { "@type": "Offer", "name": "Gratuit (quota mensuel de scans IA et dictées vocales + scans bonus via vidéo publicitaire)", "price": "0", "priceCurrency": "EUR" },
                         { "@type": "Offer", "name": "Pass Voyage VIP – Petit groupe (VIP à vie sur 1 groupe jusqu'à 4 pers., 120 scans IA partagés + 30 j sans pub dans l'app)", "price": "3.99", "priceCurrency": "EUR" },
                         { "@type": "Offer", "name": "Pass Voyage VIP – Groupe d'amis (VIP à vie sur 1 groupe jusqu'à 10 pers., 250 scans IA partagés + 30 j sans pub dans l'app)", "price": "6.99", "priceCurrency": "EUR" },
                         { "@type": "Offer", "name": "Pass Voyage VIP – Grande tribu (VIP à vie sur 1 groupe jusqu'à 25 pers., 500 scans IA partagés + 30 j sans pub dans l'app)", "price": "11.99", "priceCurrency": "EUR" },
@@ -101,23 +84,38 @@
                     "mainEntity": [
                         {
                             "@type": "Question",
+                            "name": "Comment fonctionnent les Profils Intelligents IA (sans alcool, végé, vegan, sans porc) ?",
+                            "acceptedAnswer": { "@type": "Answer", "text": "Chaque membre renseigne une seule fois son profil dans l'app (sans alcool, végétarien, vegan, sans viande ou sans porc). Dès qu'un ticket est scanné ou dicté dans un groupe, l'IA étiquette chaque article et exclut automatiquement les produits concernés des parts des membres correspondants. Vous confirmez en un geste, et chacun reste libre de modifier sa part." }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Peut-on importer un groupe Tricount, Splitwise ou Splid dans Splitou ?",
+                            "acceptedAnswer": { "@type": "Answer", "text": "Oui, grâce à l'Import Express en 5 secondes : importez soit une simple capture d'écran IA des soldes de votre groupe, soit un fichier CSV exporté depuis Tricount, Splitwise ou Splid. Splitou recrée automatiquement les membres et reprend les montants ou l'historique." }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Comment fonctionne la dictée vocale IA multi-règles ?",
+                            "acceptedAnswer": { "@type": "Answer", "text": "En mode Voyage comme en addition ponctuelle, dictez naturellement votre dépense (ex. « 84 € de courses pour tout le monde sauf Léa, et 22 € de vin juste pour Tom et moi »). L'IA découpe les lignes, applique les tags de profils alimentaires et prépare la répartition exacte au centime." }
+                        },
+                        {
+                            "@type": "Question",
                             "name": "Mes amis doivent-ils installer Splitou ?",
-                            "acceptedAnswer": { "@type": "Answer", "text": "Non. Ils scannent le QR code avec l'appareil photo de leur téléphone : une page web s'ouvre en direct dans leur navigateur (disponible en 7 langues), sans application ni compte à créer." }
+                            "acceptedAnswer": { "@type": "Answer", "text": "Non pour une addition : ils scannent le QR code avec l'appareil photo de leur téléphone et une page web s'ouvre en direct dans leur navigateur (7 langues), sans application ni compte à créer." }
                         },
                         {
                             "@type": "Question",
                             "name": "Comment fonctionne le scan de l'addition ?",
-                            "acceptedAnswer": { "@type": "Answer", "text": "Vous photographiez le ticket ; l'IA en extrait l'enseigne, chaque article, les quantités, les prix et les remises, puis Splitou vérifie que la somme correspond au total payé avant de le partager." }
+                            "acceptedAnswer": { "@type": "Answer", "text": "Vous photographiez le ticket (1 à 3 photos) ; l'IA en extrait l'enseigne, chaque article, les quantités, les prix et les remises, puis Splitou vérifie que la somme correspond au total payé avant de le partager." }
                         },
                         {
                             "@type": "Question",
                             "name": "Splitou est-il gratuit et que comprennent le Pass Voyage VIP par groupe, le Pass Vacances et Splitou Premium ?",
-                            "acceptedAnswer": { "@type": "Answer", "text": "Oui, la version gratuite inclut un quota mensuel de scans IA (rechargé chaque mois, avec scans bonus via une courte vidéo publicitaire), le partage par QR code et le mode Voyages & Groupes complet. Pour un voyage à plusieurs, le Pass Voyage VIP par groupe (paiement unique sans renouvellement : 3,99 € jusqu'à 4 pers., 6,99 € jusqu'à 10 pers. ou 11,99 € jusqu'à 25 pers., partageable automatiquement en dépense dans le groupe) passe tout le groupe en VIP à vie (0 pub dans le groupe + 30 jours sans pub dans toute l'app, pool de 120 à 500 scans IA partagés, multi-devises automatique et export PDF/CSV). À titre individuel, Splitou Premium (1,99 €/mois ou 14,99 €/an, sans engagement) et le Pass Vacances (2,99 € pour 30 jours, sans renouvellement) offrent tous les avantages Premium partout dans l'application." }
+                            "acceptedAnswer": { "@type": "Answer", "text": "Oui, la version gratuite inclut un quota mensuel de scans IA et de dictées vocales (rechargé chaque mois, avec scans bonus via une courte vidéo publicitaire), le multi-devises manuel, le partage par QR code et le mode Voyages & Groupes complet sans limite de dépenses quotidiennes. Pour un voyage à plusieurs, le Pass Voyage VIP par groupe (paiement unique sans renouvellement : 3,99 € jusqu'à 4 pers., 6,99 € jusqu'à 10 pers. ou 11,99 € jusqu'à 25 pers., partageable automatiquement en dépense) passe tout le groupe en VIP à vie (0 pub dans le groupe + 30 jours sans pub dans toute l'app, pool de 120 à 500 scans IA partagés, taux de change en direct et export PDF/CSV). À titre individuel, Splitou Premium (1,99 €/mois ou 14,99 €/an) et le Pass Vacances (2,99 € pour 30 jours, sans renouvellement) offrent tous les avantages Premium partout dans l'application." }
                         },
                         {
                             "@type": "Question",
-                            "name": "Mes photos de tickets sont-elles conservées ?",
-                            "acceptedAnswer": { "@type": "Answer", "text": "Non. Les photos ne sont jamais conservées après la lecture par l'IA, les notes partagées sont supprimées automatiquement après 90 jours et les données sont hébergées dans l'Union européenne." }
+                            "name": "Mes photos de tickets et mon IBAN sont-ils conservés ?",
+                            "acceptedAnswer": { "@type": "Answer", "text": "Non. Les photos ne sont jamais conservées après la lecture par l'IA, les coordonnées de virement (IBAN, BIC, titulaire) sont automatiquement purgées dès la clôture de la note partagée, les sessions expirées sont supprimées après 90 jours et les données sont hébergées dans l'Union européenne." }
                         }
                     ]
                 }
@@ -576,13 +574,16 @@
 
         <section id="features" class="reveal">
             <h2 class="section-title" data-i18n="feat-title">Aussi pour les voyages, les vacances et la coloc'</h2>
-            <p class="section-sub" data-i18n="feat-sub">Le mode Voyages & Groupes centralise toutes les dépenses partagées en temps réel, et calcule qui doit combien à qui.</p>
+            <p class="section-sub" data-i18n="feat-sub">Les 4 piliers Splitou 1.1 : Profils Intelligents IA, Dictée Vocale multi-règles, Import Express en 5 s et Multi-devises sans friction.</p>
             <div class="features">
-                <div class="card"><div class="feat-icon"><i class="fas fa-users"></i></div><h3 data-i18n="f1t">Groupes & édition en direct</h3><p data-i18n="f1p">Invitez vos proches par lien ou QR code, ajoutez les dépenses par scan IA ou à la main et cochez vos articles à plusieurs en temps réel.</p></div>
-                <div class="card"><div class="feat-icon"><i class="fas fa-sliders"></i></div><h3 data-i18n="f2t">Répartition ultra-flexible</h3><p data-i18n="f2p">Divisez chaque dépense à parts égales, par parts, par montants précis ou article par article.</p></div>
-                <div class="card"><div class="feat-icon"><i class="fas fa-earth-europe"></i></div><h3 data-i18n="f3t">Multi-devises</h3><p data-i18n="f3p">Saisissez vos dépenses en devises étrangères avec conversion automatique au taux en direct (Premium / VIP) ou taux libre.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-leaf"></i></div><h3 data-i18n="f10t">Profils Intelligents IA</h3><p data-i18n="f10p">Sans alcool, végétarien, vegan, sans viande ou sans porc : l'IA étiquette chaque article scanné et exclut automatiquement les personnes concernées.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-microphone-lines"></i></div><h3 data-i18n="f11t">Dictée vocale IA multi-règles</h3><p data-i18n="f11p">Pas de ticket ? Dictez votre dépense à l'oral (« 84 € sauf Léa et 22 € de vin pour Tom et moi ») : l'IA calcule chaque part au centime.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-file-import"></i></div><h3 data-i18n="f12t">Import Express en 5 s</h3><p data-i18n="f12p">Migrez un groupe Tricount, Splitwise ou Splid sans tout ressaisir grâce à une simple capture d'écran IA ou un fichier CSV.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-earth-europe"></i></div><h3 data-i18n="f3t">Multi-devises gratuit + live</h3><p data-i18n="f3p">Conversion manuelle gratuite pour tous dans la devise du groupe, et taux de change en direct automatiques en Premium / Pass VIP.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-users"></i></div><h3 data-i18n="f1t">Groupes & édition en direct</h3><p data-i18n="f1p">Invitez vos proches par lien ou QR code, ajoutez les dépenses par scan IA, dictée ou saisie et cochez vos articles à plusieurs en temps réel.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-sliders"></i></div><h3 data-i18n="f2t">Répartition ultra-flexible</h3><p data-i18n="f2p">Divisez chaque dépense à parts égales, par parts, par montants ou article par article (fractions 0,5, %), avec multi-payeurs et rentrées d'argent.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-scale-balanced"></i></div><h3 data-i18n="f4t">Soldes optimisés</h3><p data-i18n="f4p">L'algorithme d'équilibre calcule le nombre minimal de virements pour que tout le monde soit quitte.</p></div>
-                <div class="card"><div class="feat-icon"><i class="fas fa-chart-pie"></i></div><h3 data-i18n="f5t">Statistiques détaillées</h3><p data-i18n="f5p">Graphiques par catégorie, comparatif « avancé vs consommé », évolution par jour, journée record et indicateurs clés.</p></div>
+                <div class="card"><div class="feat-icon"><i class="fas fa-chart-pie"></i></div><h3 data-i18n="f5t">Stats & Cartes Wrapped 9:16</h3><p data-i18n="f5p">Graphiques par catégorie, « avancé vs consommé », journée record et cartes Story « Table Wrapped » & « Trip Wrapped » prêtes à partager.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-trophy"></i></div><h3 data-i18n="f6t">Trophées & Badges à vie</h3><p data-i18n="f6p">16 trophées en voyage et en solo (Banquier du groupe, Fine bouche, Roi de l'apéro…) conservés à vie dans votre palmarès.</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-file-export"></i></div><h3 data-i18n="f7t">Export PDF & CSV</h3><p data-i18n="f7p">Exportez vos notes et le bilan complet de vos voyages en PDF imprimable ou en tableur CSV / Excel (Premium / VIP).</p></div>
                 <div class="card"><div class="feat-icon"><i class="fas fa-bell"></i></div><h3 data-i18n="f8t">Synchronisation & alertes</h3><p data-i18n="f8p">Chaque membre est notifié lorsqu'une dépense est ajoutée et retrouve ses groupes sur tous ses appareils.</p></div>
@@ -593,10 +594,13 @@
 
         <section id="tricount-compare" class="reveal" style="margin: 50px 0 20px;">
             <div class="card" style="background: linear-gradient(160deg, rgba(91, 75, 255, .25), rgba(255, 92, 138, .12)); border: 1px solid rgba(155, 77, 255, .5); padding: 34px 28px; text-align: center; border-radius: 24px;">
-                <span class="plan-badge" style="background: rgba(155, 77, 255, .25); border-color: rgba(155, 77, 255, .55); color: #dec9ff; margin: 0 auto 12px; display: inline-block;" data-i18n="comp-badge">Alternative #1 à Tricount</span>
-                <h2 style="font-size: clamp(1.6rem, 3.2vw, 2.3rem); margin-bottom: 12px; letter-spacing: -0.5px;" data-i18n="comp-h2">Pourquoi Splitou remplace avantageusement Tricount</h2>
-                <p style="max-width: 680px; margin: 0 auto 22px; color: var(--muted); font-size: 1.05rem; line-height: 1.6;" data-i18n="comp-p">Contrairement à Tricount où il faut tout saisir et diviser à la main, Splitou scanne l'addition par IA ligne par ligne et permet à vos amis de cocher leur part depuis leur navigateur, sans installer d'app.</p>
-                <a href="alternative-tricount/" class="btn-store primary" id="btn-tricount-compare" style="margin: 0 auto;"><i class="fas fa-scale-balanced"></i> <span data-i18n="comp-btn">Consulter le grand comparatif Splitou vs Tricount vs Splitwise &rarr;</span></a>
+                <span class="plan-badge" style="background: rgba(155, 77, 255, .25); border-color: rgba(155, 77, 255, .55); color: #dec9ff; margin: 0 auto 12px; display: inline-block;" data-i18n="comp-badge">Alternative #1 à Tricount & Splitwise</span>
+                <h2 style="font-size: clamp(1.6rem, 3.2vw, 2.3rem); margin-bottom: 12px; letter-spacing: -0.5px;" data-i18n="comp-h2">Changez d'app sans rien perdre en 5 secondes</h2>
+                <p style="max-width: 700px; margin: 0 auto 22px; color: var(--muted); font-size: 1.05rem; line-height: 1.6;" data-i18n="comp-p">Scan IA ligne par ligne, Profils Intelligents sans alcool/végé/sans porc, dictée vocale multi-règles, aucune limite de dépenses quotidiennes et Import Express depuis Tricount, Splitwise ou Splid via capture IA ou CSV.</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+                    <a href="alternative-tricount/" class="btn-store primary" id="btn-tricount-compare"><i class="fas fa-scale-balanced"></i> <span data-i18n="comp-btn">Comparatif Splitou vs Tricount &rarr;</span></a>
+                    <a href="alternative-splitwise/" class="btn-store" id="btn-splitwise-compare"><i class="fas fa-file-import"></i> <span data-i18n="comp-btn2">Alternative Splitwise &amp; Import 5 s &rarr;</span></a>
+                </div>
             </div>
         </section>
         <section id="pricing" class="reveal">
@@ -672,10 +676,12 @@
             <h2 class="section-title" data-i18n="faq-title">Questions fréquentes</h2>
             <p class="section-sub"></p>
             <div class="faq">
-                <details><summary data-i18n="q-tricount">Splitou est-il une bonne alternative à Tricount et Splitwise ?</summary><p data-i18n="a-tricount">Oui. Splitou est l'alternative moderne à Tricount pensée pour l'addition au restaurant : l'IA lit le ticket article par article, vos amis scannent un QR code et cochent leurs plats en direct sans rien installer, et vous remboursent par Wero, Lydia, Revolut ou PayPal. Le mode Voyages &amp; Groupes gère aussi les vacances comme Tricount, sans limite de dépenses. <a href="alternative-tricount/" id="link-tricount">Consulter notre grand comparatif Splitou vs Tricount vs Splitwise →</a></p></details>
+                <details><summary data-i18n="q-tricount">Splitou est-il une bonne alternative à Tricount et Splitwise ?</summary><p data-i18n="a-tricount">Oui. Splitou lit le ticket article par article grâce à l'IA, exclut automatiquement l'alcool, la viande ou le porc selon le profil de chacun, comprend la dictée vocale multi-règles et permet à vos amis de cocher leurs plats en direct via QR code sans rien installer. Le mode Voyages &amp; Groupes importe vos groupes Tricount, Splitwise ou Splid en 5 secondes (capture IA ou CSV) sans limite de dépenses quotidiennes. <a href="alternative-tricount/" id="link-tricount">Voir le comparatif Splitou vs Tricount →</a></p></details>
+                <details><summary data-i18n="q-profiles">Comment fonctionnent les Profils Intelligents IA (sans alcool, végé, vegan, sans porc) ?</summary><p data-i18n="a-profiles">Chaque membre choisit son profil une seule fois (sans alcool, végétarien, vegan, sans viande ou sans porc). Après chaque scan ou dictée dans un groupe, l'IA étiquette chaque article et retire automatiquement les produits concernés des parts des personnes visées — il ne reste qu'à confirmer en un geste.</p></details>
+                <details><summary data-i18n="q-import">Peut-on importer un groupe existant depuis Tricount, Splitwise ou Splid ?</summary><p data-i18n="a-import">Oui, en 5 secondes avec l'Import Express : utilisez une simple capture d'écran IA des soldes ou un export CSV. Splitou recrée automatiquement les membres et reprend les montants ou l'historique des dépenses.</p></details>
                 <details><summary data-i18n="q1">Mes amis doivent-ils installer Splitou ?</summary><p data-i18n="a1">Non. Ils scannent le QR code avec l'appareil photo de leur téléphone : une page web s'ouvre dans leur navigateur (disponible en 7 langues), sans application ni compte à créer.</p></details>
                 <details><summary data-i18n="q2">Et si l'IA se trompe sur un article ?</summary><p data-i18n="a2">Splitou compare la somme des articles au total payé et vous signale tout écart. Vous pouvez corriger, ajouter ou supprimer une ligne avant de partager.</p></details>
-                <details><summary data-i18n="q3">Splitou gère-t-il le paiement ?</summary><p data-i18n="a3">Non : Splitou affiche vos coordonnées (Wero, Lydia, Revolut, PayPal, virement…) et le montant exact, mais le remboursement se fait dans l'application de paiement de chacun ou en espèces. Splitou ne touche jamais à votre argent.</p></details>
+                <details><summary data-i18n="q3">Splitou gère-t-il le paiement et protège-t-il mon IBAN ?</summary><p data-i18n="a3">Splitou ne touche jamais à votre argent : il affiche vos coordonnées (Wero, Lydia, Revolut, PayPal, virement SEPA…) et le montant exact, mais le remboursement se fait dans l'app de paiement de chacun ou en espèces. Vos champs IBAN, BIC et titulaire sont automatiquement supprimés dès la clôture de la note partagée.</p></details>
                 <details><summary data-i18n="q4">Comment fonctionnent la version gratuite, le Pass Voyage VIP, le Pass Vacances et Splitou Premium ?</summary><p data-i18n="a4">La version gratuite inclut un quota mensuel de scans IA rechargé le 1er du mois (plus des scans bonus via une courte vidéo publicitaire), le partage par QR code et le mode Voyages & Groupes. Le Pass Voyage VIP (paiement unique sans renouvellement : 3,99 € jusqu'à 4 pers., 6,99 € jusqu'à 10 pers. ou 11,99 € jusqu'à 25 pers.) passe tout un groupe en VIP à vie (0 pub dans le groupe + 30 jours sans pub dans l'app, pool de 120 à 500 scans IA partagés, multi-devises et export PDF/CSV) et peut être ajouté automatiquement en dépense partagée dans le groupe. Pour un usage personnel, Splitou Premium (1,99 €/mois ou 14,99 €/an) et le Pass Vacances (2,99 € pour 30 jours, sans renouvellement) débloquent tous les avantages Premium partout dans l'application.</p></details>
                 <details><summary data-i18n="q5">Que signifie « usage raisonnable » ?</summary><p data-i18n="a5">Les scans Premium et Pass Vacances sont illimités pour un usage personnel normal ; une limite technique élevée existe uniquement pour éviter les abus automatisés. Sur un groupe équipé d'un Pass Voyage VIP, tous les membres couverts partagent le pool de scans du pack (120, 250 ou 500 scans, cumulables en cas d'extension).</p></details>
                 <details><summary data-i18n="q6">Comment supprimer mon compte ?</summary><p data-i18n="a6">Depuis l'application : Réglages → « Supprimer mon compte ». Vous pouvez aussi nous écrire à contact@eljietech.fr.</p></details>
@@ -687,6 +693,9 @@
             <p class="section-sub"></p>
             <div class="docs">
                 <a class="card doc" id="doc-tricount" href="alternative-tricount/"><i class="fas fa-scale-balanced"></i><span data-i18n="dtricount">Alternative à Tricount</span></a>
+                <a class="card doc" id="doc-splitwise" href="alternative-splitwise/"><i class="fas fa-file-import"></i><span data-i18n="dsplitwise">Alternative à Splitwise</span></a>
+                <a class="card doc" id="doc-resto" href="partager-addition-restaurant/"><i class="fas fa-utensils"></i><span data-i18n="dresto">Partager une addition</span></a>
+                <a class="card doc" id="doc-repay" href="remboursement-entre-amis-wero-lydia-revolut/"><i class="fas fa-bolt"></i><span data-i18n="drepay">Rembourser entre amis</span></a>
                 <a class="card doc" id="doc-privacy" href="https://splitou-app.web.app/privacy" target="_blank" rel="noopener"><i class="fas fa-shield-alt"></i><span data-i18n="d1">Politique de confidentialité</span></a>
                 <a class="card doc" id="doc-terms" href="https://splitou-app.web.app/terms" target="_blank" rel="noopener"><i class="fas fa-file-signature"></i><span data-i18n="d2">Conditions d'utilisation (CGU)</span></a>
                 <a class="card doc" id="doc-cgv" href="https://splitou-app.web.app/cgv" target="_blank" rel="noopener"><i class="fas fa-shopping-bag"></i><span data-i18n="dcgv">Conditions de vente (CGV)</span></a>
@@ -705,16 +714,16 @@
     <script>
         // Passer à true quand la fiche correspondante est publique.
         const STORE_LIVE = { ios: true, android: true };
-        const SCREENSHOT_COUNT = 6;
+        const SCREENSHOT_COUNT = 9;
 
         const T = {
             fr: {
                 "page-title": "Splitou – Partage d'addition & frais de groupe par IA | Eljie Tech",
-                "meta-desc": "Splitou : photographiez l'addition, l'IA lit chaque article, vos amis scannent un QR code et cochent ce qu'ils ont pris en direct, sans installer d'application. Remboursement par Wero, Lydia, Revolut, PayPal ou espèces. Mode Voyages & Groupes avec édition en direct, multi-devises, statistiques, trophées et export PDF/CSV. Disponible en 7 langues.",
+                "meta-desc": "Splitou 1.1 : scan de ticket par IA, Profils Intelligents (sans alcool, végé, vegan, sans porc), dictée vocale IA multi-règles, import Tricount/Splitwise en 5 s et partage par QR code sans installer d'app. Remboursement Wero, Lydia, Revolut, PayPal ou virement SEPA. Multi-devises manuel gratuit, Wrapped 9:16 et 16 trophées. 7 langues.",
                 "og-title": "Splitou – Photographiez. Partagez. On est quittes.",
-                "og-desc": "L'IA lit l'addition, vos amis cochent ce qu'ils ont pris en direct depuis leur navigateur et vous remboursent en un geste. Mode Voyages & Groupes inclus.",
+                "og-desc": "Scan IA, profils sans alcool/végé/sans porc, dictée vocale multi-règles, import Tricount/Splitwise en 5 s et remboursement sans installer d'app.",
                 "tw-title": "Splitou – Photographiez. Partagez. On est quittes.",
-                "tw-desc": "L'IA lit l'addition, vos amis cochent ce qu'ils ont pris en direct depuis leur navigateur et vous remboursent en un geste. Mode Voyages & Groupes inclus.",
+                "tw-desc": "Scan IA, profils sans alcool/végé/sans porc, dictée vocale multi-règles, import Tricount/Splitwise en 5 s et remboursement sans installer d'app.",
                 badge: "Disponible • App Store & Google Play",
                 "qr-tag": "Lien Universel Store",
                 "qr-h": "Scannez pour installer",
@@ -723,25 +732,36 @@
                 "dl-ios": "Télécharger sur l'", "dl-android": "Disponible sur", soon: "Bientôt sur",
                 "soon-note": "Disponible dès maintenant sur iPhone et Android.",
                 chip1: "Ticket lu en quelques secondes", chip2: "0 installation pour vos amis",
-                "comp-badge": "Alternative #1 à Tricount",
-                "comp-h2": "Pourquoi Splitou remplace avantageusement Tricount",
-                "comp-p": "Contrairement à Tricount où il faut tout saisir et diviser à la main, Splitou scanne l'addition par IA ligne par ligne et permet à vos amis de cocher leur part depuis leur navigateur, sans installer d'app.",
-                "comp-btn": "Consulter le grand comparatif Splitou vs Tricount vs Splitwise →",
+                "comp-badge": "Alternative #1 à Tricount & Splitwise",
+                "comp-h2": "Changez d'app sans rien perdre en 5 secondes",
+                "comp-p": "Scan IA ligne par ligne, Profils Intelligents sans alcool/végé/sans porc, dictée vocale multi-règles, aucune limite de dépenses quotidiennes et Import Express depuis Tricount, Splitwise ou Splid via capture IA ou CSV.",
+                "comp-btn": "Comparatif Splitou vs Tricount →",
+                "comp-btn2": "Alternative Splitwise & Import 5 s →",
                 "q-tricount": "Splitou est-il une bonne alternative à Tricount et Splitwise ?",
-                "a-tricount": "Oui. Splitou est l'alternative moderne à Tricount pensée pour l'addition au restaurant : l'IA lit le ticket article par article, vos amis scannent un QR code et cochent leurs plats en direct sans rien installer, et vous remboursent par Wero, Lydia, Revolut ou PayPal. Le mode Voyages & Groupes gère aussi les vacances comme Tricount, sans limite de dépenses. Consultez notre comparatif complet ci-dessous.",
+                "a-tricount": "Oui. Splitou lit le ticket article par article grâce à l'IA, exclut automatiquement l'alcool, la viande ou le porc selon le profil de chacun, comprend la dictée vocale multi-règles et permet à vos amis de cocher leurs plats en direct via QR code sans rien installer. Le mode Voyages & Groupes importe vos groupes Tricount, Splitwise ou Splid en 5 secondes (capture IA ou CSV) sans limite de dépenses quotidiennes.",
+                "q-profiles": "Comment fonctionnent les Profils Intelligents IA (sans alcool, végé, vegan, sans porc) ?",
+                "a-profiles": "Chaque membre choisit son profil une seule fois (sans alcool, végétarien, vegan, sans viande ou sans porc). Après chaque scan ou dictée dans un groupe, l'IA étiquette chaque article et retire automatiquement les produits concernés des parts des personnes visées — il ne reste qu'à confirmer en un geste.",
+                "q-import": "Peut-on importer un groupe existant depuis Tricount, Splitwise ou Splid ?",
+                "a-import": "Oui, en 5 secondes avec l'Import Express : utilisez une simple capture d'écran IA des soldes ou un export CSV. Splitou recrée automatiquement les membres et reprend les montants ou l'historique des dépenses.",
                 dtricount: "Alternative à Tricount",
+                dsplitwise: "Alternative à Splitwise",
+                dresto: "Partager une addition",
+                drepay: "Rembourser entre amis",
                 "how-title": "Comment ça marche", "how-sub": "Quatre étapes, moins d'une minute, et plus personne ne fait de calcul de tête au restaurant.",
                 s1t: "Scannez le ticket", s1p: "L'IA lit l'enseigne, chaque article, les quantités, les prix et les remises, puis vérifie que la somme correspond au total payé.",
                 s2t: "Montrez le QR code", s2p: "Vos amis le scannent avec l'appareil photo : une page web s'ouvre en direct, sans application ni compte à créer.",
                 s3t: "Chacun coche sa part", s3p: "En direct, chacun sélectionne ses plats et boissons ; on peut partager une bouteille, et rien n'est payé deux fois.",
                 s4t: "Remboursé en un geste", s4p: "Wero, Lydia, Revolut, PayPal, virement ou espèces : le montant exact est prêt, et vous suivez en direct qui a payé.",
-                "shots-title": "Aperçu de l'application", "shots-sub": "Une interface claire, pensée pour être utilisée à table et en voyage.",
-                "feat-title": "Aussi pour les voyages, les vacances et la coloc'", "feat-sub": "Le mode Voyages & Groupes centralise toutes les dépenses partagées en temps réel, et calcule qui doit combien à qui.",
-                f1t: "Groupes & édition en direct", f1p: "Invitez vos proches par lien ou QR code, ajoutez les dépenses par scan IA ou à la main et cochez vos articles à plusieurs en temps réel.",
-                f2t: "Répartition ultra-flexible", f2p: "Divisez chaque dépense à parts égales, par parts, par montants précis ou article par article.",
-                f3t: "Multi-devises", f3p: "Saisissez vos dépenses en devises étrangères avec conversion automatique au taux en direct (Premium / VIP) ou taux libre.",
+                "shots-title": "Aperçu de l'application", "shots-sub": "Une interface sombre soignée, pensée pour être utilisée à table et en voyage.",
+                "feat-title": "Aussi pour les voyages, les vacances et la coloc'", "feat-sub": "Les 4 piliers Splitou 1.1 : Profils Intelligents IA, Dictée Vocale multi-règles, Import Express en 5 s et Multi-devises sans friction.",
+                f10t: "Profils Intelligents IA", f10p: "Sans alcool, végétarien, vegan, sans viande ou sans porc : l'IA étiquette chaque article scanné et exclut automatiquement les personnes concernées.",
+                f11t: "Dictée vocale IA multi-règles", f11p: "Pas de ticket ? Dictez votre dépense à l'oral (« 84 € sauf Léa et 22 € de vin pour Tom et moi ») : l'IA calcule chaque part au centime.",
+                f12t: "Import Express en 5 s", f12p: "Migrez un groupe Tricount, Splitwise ou Splid sans tout ressaisir grâce à une simple capture d'écran IA ou un fichier CSV.",
+                f1t: "Groupes & édition en direct", f1p: "Invitez vos proches par lien ou QR code, ajoutez les dépenses par scan IA, dictée ou saisie et cochez vos articles à plusieurs en temps réel.",
+                f2t: "Répartition ultra-flexible", f2p: "Divisez chaque dépense à parts égales, par parts, par montants ou article par article (fractions 0,5, %), avec multi-payeurs et rentrées d'argent.",
+                f3t: "Multi-devises gratuit + live", f3p: "Conversion manuelle gratuite pour tous dans la devise du groupe, et taux de change en direct automatiques en Premium / Pass VIP.",
                 f4t: "Soldes optimisés", f4p: "L'algorithme d'équilibre calcule le nombre minimal de virements pour que tout le monde soit quitte.",
-                f5t: "Statistiques détaillées", f5p: "Graphiques par catégorie, comparatif « avancé vs consommé », évolution par jour, journée record et indicateurs clés.",
+                f5t: "Stats & Cartes Wrapped 9:16", f5p: "Graphiques par catégorie, « avancé vs consommé », journée record et cartes Story « Table Wrapped » & « Trip Wrapped » prêtes à partager.",
                 f6t: "Trophées & Badges à vie", f6p: "16 trophées en voyage et en solo (Banquier du groupe, Fine bouche, Roi de l'apéro…) conservés à vie dans votre palmarès.",
                 f7t: "Export PDF & CSV", f7p: "Exportez vos notes et le bilan complet de vos voyages en PDF imprimable ou en tableur CSV / Excel (Premium / VIP).",
                 f8t: "Synchronisation & alertes", f8p: "Chaque membre est notifié lorsqu'une dépense est ajoutée et retrouve ses groupes sur tous ses appareils.",
@@ -762,21 +782,31 @@
                 "faq-title": "Questions fréquentes",
                 q1: "Mes amis doivent-ils installer Splitou ?", a1: "Non. Ils scannent le QR code avec l'appareil photo de leur téléphone : une page web s'ouvre dans leur navigateur (disponible en 7 langues), sans application ni compte à créer.",
                 q2: "Et si l'IA se trompe sur un article ?", a2: "Splitou compare la somme des articles au total payé et vous signale tout écart. Vous pouvez corriger, ajouter ou supprimer une ligne avant de partager.",
-                q3: "Splitou gère-t-il le paiement ?", a3: "Non : Splitou affiche vos coordonnées (Wero, Lydia, Revolut, PayPal, virement…) et le montant exact, mais le remboursement se fait dans l'application de paiement de chacun ou en espèces. Splitou ne touche jamais à votre argent.",
+                q3: "Splitou gère-t-il le paiement et protège-t-il mon IBAN ?", a3: "Splitou ne touche jamais à votre argent : il affiche vos coordonnées (Wero, Lydia, Revolut, PayPal, virement SEPA…) et le montant exact, mais le remboursement se fait dans l'app de paiement de chacun ou en espèces. Vos champs IBAN, BIC et titulaire sont automatiquement supprimés dès la clôture de la note partagée.",
                 q4: "Comment fonctionnent la version gratuite, le Pass Voyage VIP, le Pass Vacances et Splitou Premium ?", a4: "La version gratuite inclut un quota mensuel de scans IA rechargé le 1er du mois (plus des scans bonus via une courte vidéo publicitaire), le partage par QR code et le mode Voyages & Groupes. Le Pass Voyage VIP (paiement unique sans renouvellement : 3,99 € jusqu'à 4 pers., 6,99 € jusqu'à 10 pers. ou 11,99 € jusqu'à 25 pers.) passe tout un groupe en VIP à vie (0 pub dans le groupe + 30 jours sans pub dans l'app, pool de 120 à 500 scans IA partagés, multi-devises et export PDF/CSV) et peut être ajouté automatiquement en dépense partagée dans le groupe. Pour un usage personnel, Splitou Premium (1,99 €/mois ou 14,99 €/an) et le Pass Vacances (2,99 € pour 30 jours, sans renouvellement) débloquent tous les avantages Premium partout dans l'application.",
                 q5: "Que signifie « usage raisonnable » ?", a5: "Les scans Premium et Pass Vacances sont illimités pour un usage personnel normal ; une limite technique élevée existe uniquement pour éviter les abus automatisés. Sur un groupe équipé d'un Pass Voyage VIP, tous les membres couverts partagent le pool de scans du pack (120, 250 ou 500 scans, cumulables en cas d'extension).",
                 q6: "Comment supprimer mon compte ?", a6: "Depuis l'application : Réglages → « Supprimer mon compte ». Vous pouvez aussi nous écrire à contact@eljietech.fr.",
                 "docs-title": "Documentation & assistance", d1: "Politique de confidentialité", d2: "Conditions d'utilisation (CGU)", dcgv: "Conditions de vente (CGV)", d3: "Assistance", d4: "Suppression du compte",
                 contact: "Contact :", rights: "Tous droits réservés.", mentions: "Mentions légales",
-                shotAlt: ["Scanne l'addition, l'IA fait le reste", "Chaque article, chaque prix, vérifiés", "Un QR code, zéro installation pour tes amis", "Chacun coche ce qu'il a pris, en direct", "Wero, Lydia, Revolut, PayPal : remboursé en un geste", "Voyages et coloc' : qui doit combien à qui"]
+                shotAlt: [
+                    "Additions & Voyages, l'IA s'occupe de tout",
+                    "Scanne le ticket, chaque prix vérifié",
+                    "Sans alcool, végé, sans porc : l'IA trie automatiquement",
+                    "Dicte tes dépenses à la voix, l'IA calcule chaque part",
+                    "Un QR code, zéro installation pour tes amis",
+                    "Chacun coche ce qu'il a pris, en direct",
+                    "Remboursement instantané, on est quittes en un geste",
+                    "Voyages et coloc' : multi-devises et comptes clairs",
+                    "Importe ton groupe existant en 5 secondes"
+                ]
             },
             en: {
                 "page-title": "Splitou – AI Bill Splitting & Group Expenses | Eljie Tech",
-                "meta-desc": "Splitou: snap the receipt, AI reads every item, your friends scan a QR code and tick what they had live — no app to install. Get paid back via Wero, Lydia, Revolut, PayPal or cash. Trips & Groups mode with live collaborative editing, multi-currency, stats, trophies and PDF/CSV export. Available in 7 languages.",
+                "meta-desc": "Splitou 1.1: AI receipt scan, Smart AI dietary profiles (no alcohol, veggie, vegan, no pork), multi-rule voice AI entry, 5-second Tricount/Splitwise group import, zero-install guest QR page. Revolut, PayPal, Wero, Lydia & SEPA. Free manual multi-currency, 9:16 Wrapped cards & 16 lifetime trophies. 7 languages.",
                 "og-title": "Splitou – Snap. Share. Settled.",
-                "og-desc": "AI reads the bill, friends tick what they had live from their browser and pay you back in one tap. Trips & Groups mode included.",
+                "og-desc": "AI receipt scan, no-alcohol/veggie/no-pork profiles, multi-rule voice AI, 5s Tricount/Splitwise import and zero-install guest payback.",
                 "tw-title": "Splitou – Snap. Share. Settled.",
-                "tw-desc": "AI reads the bill, friends tick what they had live from their browser and pay you back in one tap. Trips & Groups mode included.",
+                "tw-desc": "AI receipt scan, no-alcohol/veggie/no-pork profiles, multi-rule voice AI, 5s Tricount/Splitwise import and zero-install guest payback.",
                 badge: "Available now • App Store & Google Play",
                 "qr-tag": "Universal Store Link",
                 "qr-h": "Scan to get Splitou",
@@ -785,25 +815,36 @@
                 "dl-ios": "Download on the", "dl-android": "Get it on", soon: "Coming soon on",
                 "soon-note": "Available now on iPhone and Android.",
                 chip1: "Receipt read in seconds", chip2: "Zero install for friends",
-                "comp-badge": "#1 Tricount Alternative",
-                "comp-h2": "Why Splitou is the Modern Alternative to Tricount",
-                "comp-p": "Unlike Tricount where every expense and division must be keyed in manually, Splitou scans receipts line by line with AI so friends tick what they had from their browser with zero app download.",
-                "comp-btn": "Read the Full Splitou vs Tricount vs Splitwise Comparison →",
+                "comp-badge": "#1 Tricount & Splitwise Alternative",
+                "comp-h2": "Switch apps in 5 seconds without losing a cent",
+                "comp-p": "Line-by-line AI receipt scanning, Smart AI dietary profiles (no alcohol, veggie, vegan, no pork), multi-rule voice entry, no daily expense cap and 5-second Express Import from Tricount, Splitwise or Splid via AI screenshot or CSV.",
+                "comp-btn": "Splitou vs Tricount Comparison →",
+                "comp-btn2": "Splitwise Alternative & 5s Import →",
                 "q-tricount": "Is Splitou a good alternative to Tricount and Splitwise?",
-                "a-tricount": "Yes. Splitou is the modern alternative to Tricount built for restaurant bills: AI reads the receipt item by item, friends scan a QR code and tick what they had live without installing an app, and pay you back via Revolut, PayPal, Wero, Lydia or cash. Trips & Groups mode also handles vacations like Tricount, with zero expense limits.",
+                "a-tricount": "Yes. Splitou reads receipts line by line with AI, auto-excludes alcohol, meat or pork based on each member's profile, understands multi-rule voice dictation, and lets friends tick items live via QR code with zero app download. Trips & Groups imports existing Tricount, Splitwise or Splid groups in 5 seconds (AI screenshot or CSV) with no daily expense limits.",
+                "q-profiles": "How do Smart AI dietary profiles (no alcohol, veggie, vegan, no pork) work?",
+                "a-profiles": "Each member sets their profile once (no alcohol, vegetarian, vegan, no meat or no pork). After every scanned or dictated receipt in a group, AI flags each item and automatically removes restricted lines from the right people's shares — just confirm in one tap.",
+                "q-import": "Can I import an existing Tricount, Splitwise or Splid group?",
+                "a-import": "Yes, in 5 seconds with Express Import: upload a simple AI screenshot of balances or a CSV export. Splitou recreates members and imports balances or expense history automatically.",
                 dtricount: "Tricount Alternative",
+                dsplitwise: "Splitwise Alternative",
+                dresto: "Split a restaurant bill",
+                drepay: "Pay friends back",
                 "how-title": "How it works", "how-sub": "Four steps, under a minute, and no more mental maths at the restaurant.",
                 s1t: "Scan the receipt", s1p: "AI reads the venue, every item, quantities, prices and discounts, then checks the sum matches the total you paid.",
                 s2t: "Show the QR code", s2p: "Friends scan it with their camera: a live web page opens, no app and no account needed.",
                 s3t: "Everyone ticks their share", s3p: "Live, each person selects their dishes and drinks; share a bottle, and nothing gets paid twice.",
                 s4t: "Paid back in one tap", s4p: "Wero, Lydia, Revolut, PayPal, bank transfer or cash: the exact amount is ready, and you track live who has paid.",
-                "shots-title": "App preview", "shots-sub": "A clean interface designed to be used at the table and on trips.",
-                "feat-title": "Also for trips, holidays and shared flats", "feat-sub": "Trips & Groups mode keeps every shared expense in one place in real time and works out who owes whom.",
-                f1t: "Groups & live editing", f1p: "Invite friends by link or QR code, add expenses by AI scan or manually, and tick items together in real time.",
-                f2t: "Ultra-flexible splits", f2p: "Split each expense equally, by shares, by exact amounts or item by item.",
-                f3t: "Multi-currency", f3p: "Log expenses in foreign currencies with automatic live exchange rate conversion (Premium / VIP) or custom rates.",
+                "shots-title": "App preview", "shots-sub": "A sleek dark interface designed to be used at the table and on trips.",
+                "feat-title": "Also for trips, holidays and shared flats", "feat-sub": "The 4 Splitou 1.1 pillars: Smart AI Profiles, Multi-rule Voice Entry, 5s Express Import and effortless multi-currency.",
+                f10t: "Smart AI Profiles", f10p: "No alcohol, vegetarian, vegan, no meat or no pork: AI tags every scanned item and automatically excludes restricted shares.",
+                f11t: "Multi-rule Voice AI Entry", f11p: "No receipt? Speak naturally (\"€84 groceries except Emma, €22 wine just for Jack and me\") and AI splits every cent.",
+                f12t: "5-Second Express Import", f12p: "Migrate a Tricount, Splitwise or Splid group without retyping anything via a simple AI screenshot or CSV file.",
+                f1t: "Groups & live editing", f1p: "Invite friends by link or QR code, add expenses by AI scan, voice or manually, and tick items together in real time.",
+                f2t: "Ultra-flexible splits", f2p: "Split each expense equally, by shares, exact amounts or item-by-item (fractions, 0.5, %), with multi-payers and refunds/income.",
+                f3t: "Free multi-currency + live", f3p: "Free manual conversion into your group's currency for everyone, plus automatic live exchange rates with Premium / Group VIP.",
                 f4t: "Optimised balances", f4p: "Our smart settlement algorithm computes the fewest transfers possible so everyone is square.",
-                f5t: "Detailed statistics", f5p: "Category charts, \"paid vs consumed\" breakdown, daily spending trends, record day and key insights.",
+                f5t: "Stats & 9:16 Wrapped cards", f5p: "Category charts, \"paid vs consumed\" breakdown, record day and shareable Table Wrapped & Trip Wrapped Story cards.",
                 f6t: "Lifetime Trophies & Badges", f6p: "16 trip and solo trophies (Group Banker, Foodie, Happy-hour King…) permanently saved in your profile.",
                 f7t: "PDF & CSV export", f7p: "Export your bills and full trip summaries as printable PDF reports or CSV / Excel spreadsheets (Premium / VIP).",
                 f8t: "Live sync & alerts", f8p: "Every member is notified when an expense is added and syncs their groups across all devices.",
@@ -824,13 +865,23 @@
                 "faq-title": "Frequently asked questions",
                 q1: "Do my friends need to install Splitou?", a1: "No. They scan the QR code with their phone camera: a web page opens in their browser (available in 7 languages), no app or account required.",
                 q2: "What if the AI gets an item wrong?", a2: "Splitou compares the item sum with the total paid and flags any difference. You can edit, add or delete lines before sharing.",
-                q3: "Does Splitou handle payments?", a3: "No: Splitou shows your payment details (Wero, Lydia, Revolut, PayPal, bank transfer…) and the exact amount, but the transfer happens in each person's payment app or in cash. Splitou never touches your money.",
+                q3: "Does Splitou handle payments and protect my IBAN?", a3: "Splitou never touches your money: it shows your payment details (Wero, Lydia, Revolut, PayPal, SEPA bank transfer…) and the exact amount, but the transfer happens in each person's payment app or in cash. Optional IBAN, BIC and account holder fields are automatically purged when the shared bill closes.",
                 q4: "How do the free plan, Group VIP Pass, Vacation Pass and Splitou Premium work?", a4: "The free plan includes a monthly quota of AI scans recharged on the 1st of each month (plus bonus scans via a short video ad), QR code sharing and Trips & Groups mode. The Group VIP Pass (one-time payment, no renewal: €3.99 up to 4 people, €6.99 up to 10, or €11.99 up to 25) upgrades an entire group to lifetime VIP (zero ads in the group + 30 days ad-free across the app, shared pool of 120–500 AI scans, live multi-currency and PDF/CSV export) and can be automatically added as a shared group expense. For personal use, Splitou Premium (€1.99/month or €14.99/year) and the Vacation Pass (€2.99 for 30 days, no renewal) unlock all Premium benefits across the entire app.",
                 q5: "What does \"fair use\" mean?", a5: "Premium and Vacation Pass scans are unlimited for normal personal use; a high technical cap exists only to prevent automated abuse. On a group with a Group VIP Pass, covered members share the tier's scan pool (120, 250 or 500 scans, stackable when expanded).",
                 q6: "How do I delete my account?", a6: "In the app: Settings → \"Delete my account\". You can also email contact@eljietech.fr.",
                 "docs-title": "Documentation & support", d1: "Privacy policy", d2: "Terms of use", dcgv: "Terms of sale", d3: "Support", d4: "Account deletion",
                 contact: "Contact:", rights: "All rights reserved.", mentions: "Legal notice",
-                shotAlt: ["Snap the bill, AI does the rest", "Every item, every price, checked", "One QR code, zero install for friends", "Everyone ticks what they had, live", "Wero, Lydia, Revolut, PayPal: paid back in one tap", "Trips and flatshares: who owes whom"]
+                shotAlt: [
+                    "Bills & Group Trips, AI handles it all",
+                    "Scan any receipt, every price verified",
+                    "No alcohol, veggie, no pork: AI sorts items automatically",
+                    "Dictate expenses by voice, AI splits every cent",
+                    "One QR code, zero app install for friends",
+                    "Everyone ticks what they had, live",
+                    "Instant payback, settle up in one tap",
+                    "Trips & flatshares: multi-currency and clear balances",
+                    "Import your existing group in 5 seconds"
+                ]
             }
         };
 
@@ -893,6 +944,18 @@
             [['doc-privacy', 'privacy'], ['doc-terms', 'terms'], ['doc-cgv', 'cgv'], ['doc-support', 'support'], ['doc-delete', 'delete-account']].forEach(([id, p]) => {
                 document.getElementById(id).href = `https://splitou-app.web.app/${p}${docSuffix}`;
             });
+            const tcHref = l === 'en' ? 'tricount-alternative/' : 'alternative-tricount/';
+            const swHref = l === 'en' ? 'splitwise-alternative/' : 'alternative-splitwise/';
+            const btnTc = document.getElementById('btn-tricount-compare');
+            if (btnTc) btnTc.href = tcHref;
+            const btnSw = document.getElementById('btn-splitwise-compare');
+            if (btnSw) btnSw.href = swHref;
+            const docTc = document.getElementById('doc-tricount');
+            if (docTc) docTc.href = tcHref;
+            const docSw = document.getElementById('doc-splitwise');
+            if (docSw) docSw.href = swHref;
+            const linkTc = document.getElementById('link-tricount');
+            if (linkTc) linkTc.href = tcHref;
             renderStores();
             renderShots();
         }
