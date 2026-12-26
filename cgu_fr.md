@@ -1,6 +1,6 @@
 # CONDITIONS GÉNÉRALES D’UTILISATION (CGU)
 
-**Dernière mise à jour : 22 décembre 2026**
+**Dernière mise à jour : 26 décembre 2026**
 
 
 
@@ -124,10 +124,10 @@ Les réponses fournies par l'IA :
 
 L’accès aux questions est soumis à des quotas journaliers et des fonctionnalités associées, selon la formule choisie :
 
-1. **Gratuit :** quota quotidien de base financé par la publicité (le visionnage d'une vidéo récompensée ajoute 3 questions supplémentaires sans supprimer l'affichage des publicités), jusqu'à 4 questions par discussion.
-2. **Captain (1,99€/mois ou 17,99€/an, 7 jours d'essai gratuit, sans engagement) :** permet d'obtenir 15 questions par jour sans aucune publicité (dans la limite de ces 15 questions par jour ; visionnage d'une vidéo requis pour prolonger au-delà), et jusqu'à 5 interactions questions-réponses dans la même discussion.
-3. **Legend (2,99€/mois ou 26,99€/an, 7 jours d'essai gratuit, sans engagement) :** permet d'obtenir 30 questions par jour sans aucune publicité (dans la limite de ces 30 questions par jour ; visionnage d'une vidéo requis pour prolonger au-delà), et jusqu'à 7 interactions questions-réponses dans la même discussion.
-4. **Pack de questions (one-shot) :** pack de 15 questions supplémentaires (0,99€ en achat ponctuel, sans engagement).
+1. **Gratuit :** 3 questions par jour (+ 1 seule vidéo récompensée volontaire par jour pour le chat ajoutant 3 questions supplémentaires, soit 6 questions/jour maximum), jusqu'à 4 questions par discussion, 1 club suivi, historique de conversations accessible sur les 7 derniers jours, archives du Quiz sur 7 jours (hors-classement) et ligues privées ouvertes. Publicités limitées à la bannière de l'onglet Quiz & Jeux, à l'interstitiel de la Question Quotidienne (à partir de J2) et aux vidéos récompensées volontaires (recharge chat, bouclier, 2e vie TikiDribble, archives).
+2. **Captain (1,99€/mois ou 17,99€/an, 7 jours d'essai gratuit, sans engagement) :** permet d'obtenir 15 questions par jour sans aucune publicité, jusqu'à 5 interactions questions-réponses dans la même discussion, jusqu'à 3 clubs suivis, un historique illimité et l'accès aux archives du Quiz sur 30 jours (hors-classement, sans publicité).
+3. **Legend (2,99€/mois ou 26,99€/an, 7 jours d'essai gratuit, sans engagement) :** permet d'obtenir 30 questions par jour sans aucune publicité, jusqu'à 7 interactions questions-réponses dans la même discussion, jusqu'à 5 clubs suivis, un historique illimité et l'accès aux archives du Quiz sur 30 jours (hors-classement, sans publicité).
+4. **Pass 30 jours Legend (achat unique, sans renouvellement automatique) :** 4,99€ pour 30 jours calendaires d'accès complet aux avantages du plan Legend, expirant automatiquement sans reconduction.
 
 La longueur maximale de chaque discussion (nombre de questions par discussion) varie selon le plan : 4 questions (Gratuit), 5 questions (Captain), et 7 questions (Legend).
 

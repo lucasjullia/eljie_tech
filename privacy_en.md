@@ -1,6 +1,6 @@
 # PRIVACY POLICY
 
-**Last updated: December 22, 2026**
+**Last updated: December 26, 2026**
 
 
 
@@ -69,7 +69,9 @@ The Publisher collects only the personal data strictly necessary for the operati
 
 ### 2.2 Transaction data
 
-* Subscription type (Captain / Legend)  
+* Subscription type (Captain / Legend) or Legend 30-Day Pass (expiration date)  
+
+* Followed club preferences (1 to 5 clubs) and daily chat rewarded-video refill counter (date and count)  
 
 * Payment status and transaction history (via RevenueCat)
 

@@ -1,6 +1,6 @@
 # POLITIQUE DE CONFIDENTIALITÉ
 
-**Dernière mise à jour : 22 décembre 2026**
+**Dernière mise à jour : 26 décembre 2026**
 
 
 
@@ -68,7 +68,9 @@ L’Éditeur collecte uniquement les données strictement nécessaires au foncti
 
 ### 2.2 Données de transaction
 
-* Type d’abonnement (Captain / Legend)
+* Type d’abonnement (Captain / Legend) ou Pass 30 jours Legend (date d'expiration)
+
+* Préférences de clubs suivis (1 à 5 clubs) et compteur journalier de recharge vidéo chat (date et nombre de vidéos)
 
 * Statut et historique des paiements (via RevenueCat)
 

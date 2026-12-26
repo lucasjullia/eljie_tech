@@ -1,6 +1,6 @@
 # CONDITIONS GÉNÉRALES DE VENTE (CGV)
 
-**Dernière mise à jour : 16 novembre 2026**
+**Dernière mise à jour : 26 décembre 2026**
 
 
 
@@ -63,14 +63,14 @@ L’Application propose les produits suivants, via la plateforme **RevenueCat** 
 
 ### 3.1 Abonnements (sans engagement, 7 jours d'essai gratuit)
 
-* **Captain :** permet d'obtenir 15 questions par jour, sans aucune publicité (dans la limite des 15 questions par jour ; visionnage d'une vidéo requis pour prolonger au-delà), et jusqu'à 5 interactions questions-réponses dans la même discussion.
-* **Legend :** permet d'obtenir 30 questions par jour, sans aucune publicité (dans la limite des 30 questions par jour ; visionnage d'une vidéo requis pour prolonger au-delà), et jusqu'à 7 interactions questions-réponses dans la même discussion.
+* **Captain :** permet d'obtenir 15 questions par jour, sans aucune publicité (dans la limite des 15 questions par jour), jusqu'à 5 interactions questions-réponses dans la même discussion, jusqu'à 3 clubs suivis, un historique de conversations illimité et l'accès aux archives du Quiz sur 30 jours (hors-classement, sans publicité).
+* **Legend :** permet d'obtenir 30 questions par jour, sans aucune publicité (dans la limite des 30 questions par jour), jusqu'à 7 interactions questions-réponses dans la même discussion, jusqu'à 5 clubs suivis, un historique de conversations illimité et l'accès aux archives du Quiz sur 30 jours (hors-classement, sans publicité).
 
 Ces abonnements sont disponibles en formule mensuelle ou annuelle, sans engagement, et bénéficient d'une période de 7 jours d'essai gratuit.
 
-### 3.2 Achats consommables (one-shot)
+### 3.2 Achat ponctuel (sans renouvellement automatique)
 
-* **Pack de 15 questions supplémentaires :** achat ponctuel (one-shot) sans engagement ni abonnement récurrent, permettant d'obtenir un crédit de 15 questions utilisables immédiatement après achat, non cumulables au-delà des limites techniques de l’Application.
+* **Pass 30 jours Legend :** achat ponctuel sans engagement ni renouvellement automatique, accordant pendant 30 jours calendaires l'ensemble des avantages du plan Legend (30 questions par jour, 7 interactions par discussion, sans publicité, jusqu'à 5 clubs suivis, historique illimité et archives Quiz 30 jours hors-classement). Le pass expire automatiquement à l'issue des 30 jours sans reconduction.
 
 ---
 
@@ -80,8 +80,7 @@ Les prix sont indiqués en euros (€), toutes taxes comprises (TTC). Pour les U
 
 * **Captain :** 1,99€ par mois ou 17,99€ par an (7 jours d'essai gratuit, sans engagement)
 * **Legend :** 2,99€ par mois ou 26,99€ par an (7 jours d'essai gratuit, sans engagement)
-
-* **Pack de 15 questions supplémentaires (one-shot) :** 0,99€ en achat unique
+* **Pass 30 jours Legend (achat unique, sans renouvellement) :** 4,99€
 
 L’Éditeur se réserve le droit de modifier les prix à tout moment, sans effet rétroactif sur les achats déjà effectués.
 

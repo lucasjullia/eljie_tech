@@ -1,6 +1,6 @@
 # GENERAL TERMS AND CONDITIONS OF SALE (GTC)
 
-**Last updated: November 16, 2026**
+**Last updated: December 26, 2026**
 
 
 
@@ -67,14 +67,14 @@ The Application offers the following products via the **RevenueCat** platform:
 
 ### 3.1 Subscriptions (no commitment, 7-day free trial)
 
-* **Captain:** grants 15 questions per day, completely ad-free (within the limit of 15 daily questions; watching a video is required to extend beyond), and up to 5 Q&A interactions within the same discussion thread.
-* **Legend:** grants 30 questions per day, completely ad-free (within the limit of 30 daily questions; watching a video is required to extend beyond), and up to 7 Q&A interactions within the same discussion thread.
+* **Captain:** grants 15 questions per day, completely ad-free (within the limit of 15 daily questions), up to 5 Q&A interactions within the same discussion thread, up to 3 followed clubs, unlimited conversation history, and access to 30-day off-leaderboard Quiz Archives without ads.
+* **Legend:** grants 30 questions per day, completely ad-free (within the limit of 30 daily questions), up to 7 Q&A interactions within the same discussion thread, up to 5 followed clubs, unlimited conversation history, and access to 30-day off-leaderboard Quiz Archives without ads.
 
 These subscriptions are available on a monthly or annual basis, non-binding (no commitment), and include a 7-day free trial.
 
-### 3.2 Consumable purchases (one-shot)
+### 3.2 One-time Pass (no auto-renewal)
 
-* **Pack of 15 additional questions:** one-shot purchase without commitment or recurring subscription, granting a credit of 15 questions usable immediately after purchase, non-cumulative beyond the technical limits of the Application.
+* **Legend 30-Day Pass:** one-time purchase with no commitment or automatic renewal, granting all Legend plan benefits for 30 calendar days (30 questions per day, 7 Q&A interactions per thread, ad-free, up to 5 followed clubs, unlimited history, and 30-day off-leaderboard Quiz Archives). The pass expires automatically after 30 days.
 
 ---
 
@@ -84,8 +84,7 @@ Prices are indicated in euros (€), all taxes included (TTC). For Users located
 
 * **Captain:** €1.99 per month or €17.99 per year (7-day free trial, no commitment)  
 * **Legend:** €2.99 per month or €26.99 per year (7-day free trial, no commitment)  
-
-* **Pack of 15 additional questions (one-shot):** €0.99 (one-time purchase)  
+* **Legend 30-Day Pass (one-time, non-renewing):** €4.99  
 
 The Publisher reserves the right to modify prices at any time, without retroactive effect on purchases already completed.
 
