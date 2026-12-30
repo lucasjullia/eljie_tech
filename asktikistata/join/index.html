@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="page-title">Rejoins ma Ligue Privée sur Ask TikiStata ⚽</title>
-    <meta name="description" id="meta-desc" content="Tu es invité à rejoindre une Ligue Privée sur le Défi Foot Quotidien Ask TikiStata ! Compare ton score (/1000) et ta série avec tes amis.">
+    <title id="page-title">Ask TikiStata — Ligue Privée & Invitation ⚽</title>
+    <meta name="description" id="meta-desc" content="Rejoins Ask TikiStata, affronte tes amis sur le Défi Foot 60s et profite de +3 jours Legend offerts dès ton 1er Quiz (sans renouvellement auto).">
     <link rel="canonical" href="https://eljietech.fr/asktikistata/join/" />
     <link rel="icon" type="image/png" href="../app/tikistata-icon.png">
 
     <!-- Open Graph Social Card -->
-    <meta property="og:title" content="🏆 Rejoins ma Ligue Privée Ask TikiStata !">
-    <meta property="og:description" content="Relève le Défi Foot Quotidien en 60s et viens battre mon score (/1000) et ma série dans notre ligue entre amis !">
+    <meta property="og:title" content="🎁 Invitation Ask TikiStata — Ligue Privée & +3j Legend !">
+    <meta property="og:description" content="Relève le Défi Foot Quotidien 60s entre amis et débloque +3 jours Legend offerts dès ton 1er Quiz (sans renouvellement auto) !">
     <meta property="og:image" content="https://eljietech.fr/asktikistata/app/tikistata-join-og.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -20,8 +20,8 @@
     <meta property="og:type" content="website">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="🏆 Rejoins ma Ligue Privée Ask TikiStata !">
-    <meta name="twitter:description" content="Relève le Défi Foot Quotidien en 60s et viens battre mon score et ma série dans notre ligue entre amis !">
+    <meta name="twitter:title" content="🎁 Invitation Ask TikiStata — Ligue Privée & +3j Legend !">
+    <meta name="twitter:description" content="Relève le Défi Foot Quotidien 60s entre amis et débloque +3 jours Legend offerts dès ton 1er Quiz (sans renouvellement auto) !">
     <meta name="twitter:image" content="https://eljietech.fr/asktikistata/app/tikistata-join-og.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -36,7 +36,7 @@
             --cyan: #00F0FF;
             --gold: #FFD166;
             --bg: #050712;
-            --card-bg: rgba(14, 21, 42, 0.84);
+            --card-bg: rgba(14, 21, 42, 0.86);
             --grad: linear-gradient(135deg, var(--blue) 0%, var(--sky) 55%, var(--cyan) 100%);
             --text: #F4F7FF;
             --muted: #98A6C7;
@@ -70,7 +70,7 @@
             background: var(--card-bg);
             border: 1px solid rgba(0, 240, 255, 0.42);
             border-radius: 30px;
-            padding: 36px 28px;
+            padding: 34px 26px;
             max-width: 480px;
             width: 100%;
             text-align: center;
@@ -79,11 +79,11 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 16px;
+            gap: 14px;
         }
         .app-icon {
-            width: 88px;
-            height: 88px;
+            width: 84px;
+            height: 84px;
             border-radius: 22px;
             box-shadow: 0 12px 30px rgba(29, 99, 255, 0.45);
         }
@@ -96,33 +96,48 @@
             background: rgba(255, 209, 102, 0.14);
             border: 1px solid rgba(255, 209, 102, 0.45);
             color: var(--gold);
-            font-size: 0.76rem;
+            font-size: 0.75rem;
             font-weight: 800;
             letter-spacing: 0.6px;
             text-transform: uppercase;
         }
         h1 {
             font-family: 'Oswald', sans-serif;
-            font-size: 2.15rem;
+            font-size: 2.05rem;
             line-height: 1.1;
             background: var(--grad);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         .lead { color: var(--muted); font-size: 0.92rem; line-height: 1.5; }
+        .gift-banner {
+            width: 100%;
+            background: rgba(255, 209, 102, 0.10);
+            border: 1px solid rgba(255, 209, 102, 0.48);
+            border-radius: 14px;
+            padding: 11px 14px;
+            color: #FFE4A3;
+            font-size: 0.85rem;
+            font-weight: 700;
+            line-height: 1.4;
+        }
         .code-box {
             width: 100%;
             background: rgba(5, 10, 24, 0.85);
             border: 1.5px dashed rgba(0, 240, 255, 0.55);
             border-radius: 16px;
-            padding: 16px;
+            padding: 14px;
             display: flex;
             flex-direction: column;
             align-items: center;
             gap: 6px;
         }
-        .code-label { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
-        .code-value { font-family: 'Oswald', monospace; font-size: 2.2rem; letter-spacing: 6px; color: var(--cyan); font-weight: 700; }
+        .code-box.ref-box {
+            border-color: rgba(255, 209, 102, 0.6);
+        }
+        .code-label { font-size: 0.73rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; font-weight: 700; }
+        .code-value { font-family: 'Oswald', monospace; font-size: 2.05rem; letter-spacing: 5px; color: var(--cyan); font-weight: 700; }
+        .code-box.ref-box .code-value { color: var(--gold); letter-spacing: 4px; font-size: 1.75rem; }
         .btn-primary {
             width: 100%;
             display: flex;
@@ -200,10 +215,20 @@
         <h1 id="heading-txt">Rejoins ma Ligue TikiStata !</h1>
         <p class="lead" id="lead-txt">Affronte tes amis chaque jour sur le Défi Foot 60s : classement hebdo, mensuel et séries de victoires.</p>
 
+        <div class="gift-banner" id="gift-banner" style="display:none;">
+            🎁 <span id="gift-txt">+3 jours Legend offerts dès ton 1er Quiz (sans renouvellement auto).</span>
+        </div>
+
         <div class="code-box" id="code-box" style="display:none;">
             <span class="code-label" id="code-label">Code de la ligue</span>
             <div class="code-value" id="code-value">------</div>
-            <button class="btn-copy" id="btn-copy" onclick="copyCode()"><i class="fas fa-copy"></i> <span id="copy-txt">Copier le code</span></button>
+            <button class="btn-copy" id="btn-copy" onclick="copyValue('league')"><i class="fas fa-copy"></i> <span id="copy-txt">Copier le code</span></button>
+        </div>
+
+        <div class="code-box ref-box" id="ref-box" style="display:none;">
+            <span class="code-label" id="ref-label">Code parrain</span>
+            <div class="code-value" id="ref-value">--------</div>
+            <button class="btn-copy" id="btn-copy-ref" onclick="copyValue('ref')"><i class="fas fa-copy"></i> <span id="copy-ref-txt">Copier le code parrain</span></button>
         </div>
 
         <a class="btn-primary" id="open-app-btn" href="asktikistata://asktikistata.com/daily-question">
@@ -226,38 +251,151 @@
 
     <script>
         (function() {
+            var I18N = {
+                fr: {
+                    badgeLeague: 'Invitation Ligue Privée',
+                    badgeRef: 'Invitation Parrainage',
+                    headingLeague: 'Rejoins ma Ligue TikiStata !',
+                    headingRef: 'Rejoins-moi sur Ask TikiStata !',
+                    leadLeague: 'Affronte tes amis chaque jour sur le Défi Foot 60s : classement hebdo, mensuel et séries de victoires.',
+                    leadRef: 'Pose tes questions stats foot à l\'IA (données certifiées) et relève le Défi Foot Quotidien en 60s.',
+                    gift: '+3 jours Legend offerts dès ton 1er Quiz Quotidien (sans renouvellement auto).',
+                    codeLabel: 'Code de la ligue',
+                    refLabel: 'Code parrain',
+                    copy: 'Copier le code',
+                    copyRef: 'Copier le code parrain',
+                    copied: 'Copié !',
+                    open: 'Ouvrir dans Ask TikiStata',
+                    noApp: 'Pas encore l\'application ?'
+                },
+                en: {
+                    badgeLeague: 'Private League Invite',
+                    badgeRef: 'Friend Invite',
+                    headingLeague: 'Join my TikiStata League!',
+                    headingRef: 'Join me on Ask TikiStata!',
+                    leadLeague: 'Challenge your friends every day on the 60s Football Quiz: weekly & monthly points + streak leaderboards.',
+                    leadRef: 'Ask our football stats AI (certified data) and take the daily 60s Football Challenge.',
+                    gift: '+3 days of Legend free after your 1st Daily Quiz (no auto-renewal).',
+                    codeLabel: 'League Code',
+                    refLabel: 'Referral Code',
+                    copy: 'Copy code',
+                    copyRef: 'Copy referral code',
+                    copied: 'Copied!',
+                    open: 'Open in Ask TikiStata',
+                    noApp: 'Don\'t have the app yet?'
+                },
+                es: {
+                    badgeLeague: 'Invitación a Liga Privada',
+                    badgeRef: 'Invitación de Amigo',
+                    headingLeague: '¡Únete a mi Liga TikiStata!',
+                    headingRef: '¡Únete a Ask TikiStata!',
+                    leadLeague: 'Compite cada día en el Reto de Fútbol 60s: ranking semanal, mensual y rachas.',
+                    leadRef: 'Consulta estadísticas de fútbol certificadas con IA y juega el Reto Diario 60s.',
+                    gift: '+3 días Legend gratis tras tu 1.er Quiz Diario (sin renovación automática).',
+                    codeLabel: 'Código de la liga',
+                    refLabel: 'Código de referido',
+                    copy: 'Copiar código',
+                    copyRef: 'Copiar código de referido',
+                    copied: '¡Copiado!',
+                    open: 'Abrir en Ask TikiStata',
+                    noApp: '¿Aún no tienes la app?'
+                },
+                it: {
+                    badgeLeague: 'Invito Lega Privata',
+                    badgeRef: 'Invito Amico',
+                    headingLeague: 'Unisciti alla mia Lega TikiStata!',
+                    headingRef: 'Unisciti ad Ask TikiStata!',
+                    leadLeague: 'Sfida gli amici ogni giorno nel Quiz Calcio 60s: classifiche settimanali, mensili e serie.',
+                    leadRef: 'Scopri statistiche calcio certificate con IA e gioca alla Sfida Giornaliera 60s.',
+                    gift: '+3 giorni Legend gratis dopo il tuo 1° Quiz Giornaliero (senza rinnovo automatico).',
+                    codeLabel: 'Codice della lega',
+                    refLabel: 'Codice invito',
+                    copy: 'Copia codice',
+                    copyRef: 'Copia codice invito',
+                    copied: 'Copiato!',
+                    open: 'Apri in Ask TikiStata',
+                    noApp: 'Non hai ancora l\'app?'
+                },
+                pt: {
+                    badgeLeague: 'Convite Liga Privada',
+                    badgeRef: 'Convite de Amigo',
+                    headingLeague: 'Entra na minha Liga TikiStata!',
+                    headingRef: 'Junta-te ao Ask TikiStata!',
+                    leadLeague: 'Desafia os teus amigos todos os dias no Quiz Futebol 60s: rankings semanais, mensais e séries.',
+                    leadRef: 'Explora estatísticas de futebol certificadas com IA e joga o Desafio Diário 60s.',
+                    gift: '+3 dias Legend grátis após o teu 1.º Quiz Diário (sem renovação automática).',
+                    codeLabel: 'Código da liga',
+                    refLabel: 'Código de convite',
+                    copy: 'Copiar código',
+                    copyRef: 'Copiar código de convite',
+                    copied: 'Copiado!',
+                    open: 'Abrir no Ask TikiStata',
+                    noApp: 'Ainda não tens a app?'
+                },
+                de: {
+                    badgeLeague: 'Einladung Private Liga',
+                    badgeRef: 'Freunde-Einladung',
+                    headingLeague: 'Tritt meiner TikiStata-Liga bei!',
+                    headingRef: 'Komm zu Ask TikiStata!',
+                    leadLeague: 'Tritt täglich im 60s-Fußball-Quiz gegen Freunde an: Wochen-, Monats- & Serien-Ranglisten.',
+                    leadRef: 'Frag die KI zu zertifizierten Fußballdaten und spiele die tägliche 60s-Challenge.',
+                    gift: '+3 Tage Legend gratis nach deinem 1. Tagesquiz (ohne automatische Verlängerung).',
+                    codeLabel: 'Liga-Code',
+                    refLabel: 'Empfehlungscode',
+                    copy: 'Code kopieren',
+                    copyRef: 'Empfehlungscode kopieren',
+                    copied: 'Kopiert!',
+                    open: 'In Ask TikiStata öffnen',
+                    noApp: 'Hast du die App noch nicht?'
+                }
+            };
+
             var p = new URLSearchParams(window.location.search);
             var rawCode = (p.get('code') || '').replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 8);
-            var navLang = ((navigator.languages && navigator.languages[0]) || navigator.language || 'fr').toLowerCase();
-            var isEn = navLang.startsWith('en');
+            var rawRef = (p.get('ref') || '').replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 12);
+            var forcedLang = (p.get('lang') || '').toLowerCase().slice(0, 2);
+            var navLang = forcedLang || ((navigator.languages && navigator.languages[0]) || navigator.language || 'fr').toLowerCase().slice(0, 2);
+            var lang = I18N[navLang] ? navLang : 'en';
+            var t = I18N[lang];
 
-            if (isEn) {
-                document.documentElement.lang = 'en';
-                document.getElementById('badge-txt').textContent = 'Private League Invite';
-                document.getElementById('heading-txt').textContent = 'Join my TikiStata League!';
-                document.getElementById('lead-txt').textContent = 'Challenge your friends every day on the 60s Football Quiz: weekly & monthly points + streak leaderboards.';
-                document.getElementById('code-label').textContent = 'League Code';
-                document.getElementById('copy-txt').textContent = 'Copy code';
-                document.getElementById('open-txt').textContent = 'Open in Ask TikiStata';
-                document.getElementById('no-app-txt').textContent = 'Don\'t have the app yet?';
-            }
+            document.documentElement.lang = lang;
+            var isLeagueMode = !!rawCode;
+            document.getElementById('badge-txt').textContent = isLeagueMode ? t.badgeLeague : t.badgeRef;
+            document.getElementById('heading-txt').textContent = isLeagueMode ? t.headingLeague : t.headingRef;
+            document.getElementById('lead-txt').textContent = isLeagueMode ? t.leadLeague : t.leadRef;
+            document.getElementById('gift-txt').textContent = t.gift;
+            document.getElementById('code-label').textContent = t.codeLabel;
+            document.getElementById('ref-label').textContent = t.refLabel;
+            document.getElementById('copy-txt').textContent = t.copy;
+            document.getElementById('copy-ref-txt').textContent = t.copyRef;
+            document.getElementById('open-txt').textContent = t.open;
+            document.getElementById('no-app-txt').textContent = t.noApp;
 
-            var deepLink = rawCode
-                ? 'asktikistata://asktikistata.com/daily-question?joinLeague=' + encodeURIComponent(rawCode)
-                : 'asktikistata://asktikistata.com/daily-question';
+            var qParts = [];
+            if (rawCode) qParts.push('joinLeague=' + encodeURIComponent(rawCode));
+            if (rawRef) qParts.push('ref=' + encodeURIComponent(rawRef));
+            var deepLink = 'asktikistata://asktikistata.com/daily-question' + (qParts.length ? '?' + qParts.join('&') : '');
 
             document.getElementById('open-app-btn').href = deepLink;
             if (rawCode) {
                 document.getElementById('code-box').style.display = 'flex';
                 document.getElementById('code-value').textContent = rawCode;
             }
+            if (rawRef) {
+                document.getElementById('gift-banner').style.display = 'block';
+                document.getElementById('ref-box').style.display = 'flex';
+                document.getElementById('ref-value').textContent = rawRef;
+            }
 
-            window.copyCode = function() {
-                if (!rawCode) return;
-                navigator.clipboard && navigator.clipboard.writeText(rawCode);
-                document.getElementById('copy-txt').textContent = isEn ? 'Copied!' : 'Copié !';
+            window.copyValue = function(kind) {
+                var val = kind === 'ref' ? rawRef : rawCode;
+                if (!val) return;
+                navigator.clipboard && navigator.clipboard.writeText(val);
+                var spanId = kind === 'ref' ? 'copy-ref-txt' : 'copy-txt';
+                var baseLabel = kind === 'ref' ? t.copyRef : t.copy;
+                document.getElementById(spanId).textContent = t.copied;
                 setTimeout(function() {
-                    document.getElementById('copy-txt').textContent = isEn ? 'Copy code' : 'Copier le code';
+                    document.getElementById(spanId).textContent = baseLabel;
                 }, 2000);
             };
 
@@ -268,7 +406,6 @@
             if (isIOS) document.getElementById('btn-ios').classList.add('highlight');
             if (isAndroid) document.getElementById('btn-android').classList.add('highlight');
 
-            // Auto-attempt deep link on mobile (safe non-blocking fallback to page + store buttons)
             if ((isIOS || isAndroid) && p.get('noredirect') !== '1') {
                 setTimeout(function() {
                     window.location.href = deepLink;
